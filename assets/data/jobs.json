@@ -1,36 +1,98 @@
 {
-  "generated": "2026-11-08T13:37:44.413916",
-  "count": 24,
+  "generated": "2026-11-27T09:14:50.748359",
+  "count": 23,
   "jobs": [
     {
-      "id": 3555,
-      "title": "Director, Research Computing, Data & Technology",
-      "company": "Harvard Pilgrim Health Care Institute",
-      "location": "Boston MA USA",
-      "city": "Boston",
-      "state": "MA",
-      "country": "USA",
-      "description": "This individual is responsible for developing and executing the Institute's research technology strategy and oversight of research computing, research technology, data enablement, and related support staff. The position directly supervises a team of four and is expected to provide leadership and oversight for research technology initiatives, including evaluating and, where warranted, redesigning the roles, structure, and responsibilities of this team to align with the Institute's research technology strategy. Key Responsibilties/Duties: Provide strategic leadership and maintain a multi-year roadmap for research computing, data management, analytics, AI, and digital research enablement.",
-      "url": "https://point32health.wd5.myworkdayjobs.com/en-US/THP/details/Director--Research--Computing--Data---Technology_R9552",
-      "posted": "2026-11-08",
-      "submitted": true,
-      "featured": true,
+      "id": 3558,
+      "title": "Director, Research Infrastructure",
+      "company": "University of Saskatchewan",
+      "location": "Saskatoon SK CA",
+      "city": "Saskatoon",
+      "state": "SK",
+      "country": "Canada",
+      "description": "The director, research infrastructure provides strategic leadership and operational oversight for research infrastructure across the university. This position leads the planning, development, sustainability, and modernization of scientific equipment, facilities, and research infrastructure resources. Directs and oversees the acquisition, allocation, and utilization of equipment and assets within core facilities, collaborating with laboratory and academic leaders to establish priorities and resolve competing operational needs. Manages the full employee lifecycle of direct reports, including hiring, professional development, mentoring, assigning workflow, and performance management.",
+      "url": "https://usask.csod.com/ux/ats/careersite/14/home/requisition/15776?c=usask",
+      "posted": "2026-11-27",
+      "submitted": false,
+      "featured": false,
       "categories": [
-        "Cloud",
-        "HPC",
+        "Academia",
+        "Core Facility",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "sector": [
+          "Academia"
+        ],
+        "domain": [
+          "Core Facility"
+        ],
+        "role": [
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3557,
+      "title": "Director, Applied AI Engineering",
+      "company": "Vector Institute",
+      "location": "Toronto ON CA",
+      "city": "Toronto",
+      "state": "ON",
+      "country": "Canada",
+      "description": "Reporting to the VP, AI Engineering, the Director leads Vector's technical engagements with industry sponsors, public sector organizations, startups, and strategic partners. They advise technical leaders on AI architecture and deployment, oversee practical engineering projects, and manage a small team of AI builders and technical advisors. Lead and mentor a small team of AI builders and advisors maintaining high standards for AI engineering quality and delivery; Architect and oversee proofs of concept, prototypes, and targeted AI engineering projects addressing real-world adoption challenges;",
+      "url": "https://www.linkedin.com/jobs/view/4492849717/",
+      "posted": "2026-11-21",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Data Science/ML/AI",
         "Nonprofit",
+        "Consulting",
+        "Software Development",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Data Science/ML/AI",
+          "Software Development"
+        ],
+        "sector": [
+          "Nonprofit"
+        ],
+        "role": [
+          "Consulting",
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3556,
+      "title": "Chief, Scientific Computing Branch",
+      "company": "National Library of Medicine",
+      "location": "Bethesda MD USA",
+      "city": "Bethesda",
+      "state": "MD",
+      "country": "USA",
+      "description": "The SCB Chief will be appointed to a position in the Senior Biomedical Research and Biomedical Product Assessment Service (SBRBPAS) and will lead a team of approximately 15 federal and contract staff and manage a budget of approximately $5 million. The SCB Chief will lead the design and development of scientific computing tools and next generation enterprise computational infrastructure to enable applied clinical informatics research and development. Directing all SCB activities, programs and staff as well as performing supervisory duties including mentoring staff, managing the budget, and conducting staff performance evaluations and training.",
+      "url": "https://hr.nih.gov/careers/open-positions/job-82812c22-a952-4a0c-ab1d-eee6ff326b77",
+      "posted": "2026-11-12",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Data Science/ML/AI",
+        "Public sector",
         "Data Management/Governance",
         "Biomedical",
         "People Manager"
       ],
       "categoryTypes": {
         "technical": [
-          "Cloud",
-          "HPC",
+          "Data Science/ML/AI",
           "Data Management/Governance"
         ],
         "sector": [
-          "Nonprofit"
+          "Public sector"
         ],
         "domain": [
           "Biomedical"
@@ -73,32 +135,40 @@
       }
     },
     {
-      "id": 3550,
-      "title": "Ecosystem Lead (Senior Research Fellow)",
-      "company": "Queen's University Belfast",
-      "location": "Belfast UK",
-      "city": "Belfast",
-      "state": "",
-      "country": "UK",
-      "description": "The Ecosystem Lead will make an instrumental contribution to FortranFuture’s work on bringing together the global ecosystem, fore-sighting possible futures for the ecosystem, roadmapping expected opportunities and challenges, and establishing a sustainable community and research network for beyond the funded life-time of the project, as well as contributing (where appropriate) to the strategic oversight and allocation of approx. £450K flexible funding and securing future funding. The Ecosystem Lead will work closely with the Project Lead and Co-lead, other research colleagues, the project manager and other professional services (e.g., in the Centre for Intelligent Sustainable Computing and the School of Electronics, Electrical Engineering and Computer Science) and with the Accountability and Advisory Board.",
-      "url": "https://www.jobs.ac.uk/job/DTD796/ecosystem-lead-senior-research-fellow-06-fte",
-      "posted": "2026-10-27",
-      "submitted": false,
+      "id": 3555,
+      "title": "Director, Research Computing, Data & Technology",
+      "company": "Harvard Pilgrim Health Care Institute",
+      "location": "Boston MA USA",
+      "city": "Boston",
+      "state": "MA",
+      "country": "USA",
+      "description": "This individual is responsible for developing and executing the Institute's research technology strategy and oversight of research computing, research technology, data enablement, and related support staff. The position directly supervises a team of four and is expected to provide leadership and oversight for research technology initiatives, including evaluating and, where warranted, redesigning the roles, structure, and responsibilities of this team to align with the Institute's research technology strategy. Key Responsibilties/Duties: Provide strategic leadership and maintain a multi-year roadmap for research computing, data management, analytics, AI, and digital research enablement.",
+      "url": "https://point32health.wd5.myworkdayjobs.com/en-US/THP/details/Director--Research--Computing--Data---Technology_R9552",
+      "posted": "2026-11-08",
+      "submitted": true,
       "featured": false,
       "categories": [
-        "Academia",
-        "Project/Program Manager",
-        "Software Development"
+        "Cloud",
+        "HPC",
+        "Nonprofit",
+        "Data Management/Governance",
+        "Biomedical",
+        "People Manager"
       ],
       "categoryTypes": {
+        "technical": [
+          "Cloud",
+          "HPC",
+          "Data Management/Governance"
+        ],
         "sector": [
-          "Academia"
+          "Nonprofit"
+        ],
+        "domain": [
+          "Biomedical"
         ],
         "role": [
-          "Project/Program Manager"
-        ],
-        "technical": [
-          "Software Development"
+          "People Manager"
         ]
       }
     },
@@ -207,38 +277,6 @@
         ],
         "role": [
           "Executive"
-        ]
-      }
-    },
-    {
-      "id": 3525,
-      "title": "Associate Director for Consulting, Center for Advanced Computing",
-      "company": "Cornell University",
-      "location": "Ithaca NY USA",
-      "city": "Ithaca",
-      "state": "NY",
-      "country": "USA",
-      "description": "As Associate Director for Consulting, you will lead a team of professionals who collaborate with Cornell faculty and research groups to find and deliver solutions to complex computational problems. These solutions may comprise programming, code improvement, website or database options, education, or expert consulting. You will participate in multi-institutional efforts, including leading dispersed teams for funded collaborations, and you will lead planning and implementation efforts for externally funded team projects, such as an online HPC training environment. As part of CAC’s leadership team, you will partner with the Director and the Associate Director for Operations and Systems on planning, strategic decision-making, budgeting, staffing, service offerings, rate-setting, and policies and procedures to support CAC’s smooth operation.",
-      "url": "https://jobs.hr.cornell.edu/us/en/job/WDR-00060631/Associate-Director-for-Consulting-Center-for-Advanced-Computing",
-      "posted": "2026-10-04",
-      "submitted": false,
-      "featured": false,
-      "categories": [
-        "HPC",
-        "Academia",
-        "Support",
-        "People Manager"
-      ],
-      "categoryTypes": {
-        "technical": [
-          "HPC",
-          "Support"
-        ],
-        "sector": [
-          "Academia"
-        ],
-        "role": [
-          "People Manager"
         ]
       }
     },
@@ -383,40 +421,6 @@
         ],
         "role": [
           "Executive"
-        ]
-      }
-    },
-    {
-      "id": 3523,
-      "title": "Data & AI Services Group Lead",
-      "company": "Berkeley Lab",
-      "location": "Berkeley CA USA",
-      "city": "Berkeley",
-      "state": "CA",
-      "country": "USA",
-      "description": "The Data and AI Services (DAS) Group at NERSC provides AI, analytics, and data management support to more than 11,000 users, addressing challenges at the intersection of AI, simulations, and experimental data. The DAS Group Leader will lead, mentor, and guide the team while helping develop and execute NERSC, Computing Sciences Area, and Department of Energy strategic initiatives in AI and advanced computing. The group advises users on AI, data analysis, and complex workflows; provides training in AI/ML and data management; supports software and large-scale data challenges; and collaborates across Berkeley Lab research initiatives.",
-      "url": "https://jobs.lbl.gov/jobs/data-ai-services-group-lead-7623",
-      "posted": "2026-10-04",
-      "submitted": false,
-      "featured": false,
-      "categories": [
-        "Data Science/ML/AI",
-        "HPC",
-        "Public sector",
-        "Data Management/Governance",
-        "People Manager"
-      ],
-      "categoryTypes": {
-        "technical": [
-          "Data Science/ML/AI",
-          "HPC",
-          "Data Management/Governance"
-        ],
-        "sector": [
-          "Public sector"
-        ],
-        "role": [
-          "People Manager"
         ]
       }
     },
@@ -729,36 +733,6 @@
         ],
         "role": [
           "Product Manager"
-        ]
-      }
-    },
-    {
-      "id": 3544,
-      "title": "R&D Manager, Quantum Computer Science",
-      "company": "Sandia National Laboratories",
-      "location": "Albuquerque NM USA",
-      "city": "Albuquerque",
-      "state": "NM",
-      "country": "USA",
-      "description": "We are seeking a Manager to lead Sandia's Quantum Computer Science Department, a multidisciplinary R&D organization advancing foundational quantum computing research. The selected candidate will provide people, technical, operational, and strategic leadership for a high-performing research department. Key responsibilities include staff development, program development, sponsor engagement, strategic planning, and partnership building across Sandia, the broader national laboratory complex, academia, industry, and federal agencies. This role offers the opportunity to shape Sandia's quantum information science strategy and help advance quantum technologies in support of national needs.",
-      "url": "https://sandia.jobs/albuquerque-nm/rd-manager-quantum-computer-science-1425/DD6D715B2678452F817B09B979E8D203/job/?vs=1606",
-      "posted": "2026-10-04",
-      "submitted": false,
-      "featured": false,
-      "categories": [
-        "Quantum Computing",
-        "Public sector",
-        "People Manager"
-      ],
-      "categoryTypes": {
-        "technical": [
-          "Quantum Computing"
-        ],
-        "sector": [
-          "Public sector"
-        ],
-        "role": [
-          "People Manager"
         ]
       }
     },
