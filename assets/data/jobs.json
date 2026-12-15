@@ -1,31 +1,39 @@
 {
-  "generated": "2026-11-27T09:14:50.748359",
-  "count": 23,
+  "generated": "2026-12-15T12:33:22.359246",
+  "count": 18,
   "jobs": [
     {
-      "id": 3558,
-      "title": "Director, Research Infrastructure",
-      "company": "University of Saskatchewan",
-      "location": "Saskatoon SK CA",
-      "city": "Saskatoon",
-      "state": "SK",
-      "country": "Canada",
-      "description": "The director, research infrastructure provides strategic leadership and operational oversight for research infrastructure across the university. This position leads the planning, development, sustainability, and modernization of scientific equipment, facilities, and research infrastructure resources. Directs and oversees the acquisition, allocation, and utilization of equipment and assets within core facilities, collaborating with laboratory and academic leaders to establish priorities and resolve competing operational needs. Manages the full employee lifecycle of direct reports, including hiring, professional development, mentoring, assigning workflow, and performance management.",
-      "url": "https://usask.csod.com/ux/ats/careersite/14/home/requisition/15776?c=usask",
-      "posted": "2026-11-27",
+      "id": 3560,
+      "title": "Assistant Director of Analytics and Data Science",
+      "company": "University of North Carolina at Chapel Hill",
+      "location": "Chapel Hill NC USA",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "country": "USA",
+      "description": "The Assistant Director will provide technical leadership, setting the analytical direction of research projects. The Assistant Director will be the PI and lead projects including the development of algorithms and tools involving, but not limited to: machine learning, artificial intelligence, image analysis, natural language processing, bioinformatics, graph analysis, and semantic search.",
+      "url": "https://unc.peopleadmin.com/postings/329927",
+      "posted": "2026-12-15",
       "submitted": false,
       "featured": false,
       "categories": [
+        "Computer Vision",
+        "Data Science/ML/AI",
+        "Natural Language Processing",
         "Academia",
-        "Core Facility",
+        "Biomedical",
         "People Manager"
       ],
       "categoryTypes": {
+        "technical": [
+          "Computer Vision",
+          "Data Science/ML/AI",
+          "Natural Language Processing"
+        ],
         "sector": [
           "Academia"
         ],
         "domain": [
-          "Core Facility"
+          "Biomedical"
         ],
         "role": [
           "People Manager"
@@ -33,36 +41,62 @@
       }
     },
     {
-      "id": 3557,
-      "title": "Director, Applied AI Engineering",
-      "company": "Vector Institute",
-      "location": "Toronto ON CA",
-      "city": "Toronto",
-      "state": "ON",
-      "country": "Canada",
-      "description": "Reporting to the VP, AI Engineering, the Director leads Vector's technical engagements with industry sponsors, public sector organizations, startups, and strategic partners. They advise technical leaders on AI architecture and deployment, oversee practical engineering projects, and manage a small team of AI builders and technical advisors. Lead and mentor a small team of AI builders and advisors maintaining high standards for AI engineering quality and delivery; Architect and oversee proofs of concept, prototypes, and targeted AI engineering projects addressing real-world adoption challenges;",
-      "url": "https://www.linkedin.com/jobs/view/4492849717/",
-      "posted": "2026-11-21",
+      "id": 3561,
+      "title": "Research Computing Service Lead",
+      "company": "University of Sheffield",
+      "location": "Sheffield UK",
+      "city": "Sheffield",
+      "state": "",
+      "country": "UK",
+      "description": "The Research Computing Service Lead manages the Research Computing Support team and is accountable for the day-to-day operation, performance, and continuous improvement of the services that give researchers access to this infrastructure. Reporting to the Head of Product for Research and Innovation IT, this is a leadership role focused on building and developing a high-performing support team, ensuring researchers have reliable access to the tools and platforms they need, identifying and delivering operational service improvements, and acting as a visible, trusted point of contact for PIs and research group leaders. Build and maintain effective, trusted relationships with PIs and research group leaders across the University, particularly heavy and emerging users of research computing, acting as their main point of contact for the Research Computing Support service.",
+      "url": "https://jobsite.sheffield.ac.uk/job/Research-Computing-Service-Lead/3507-en_GB/",
+      "posted": "2026-12-15",
       "submitted": false,
       "featured": false,
       "categories": [
-        "Data Science/ML/AI",
-        "Nonprofit",
-        "Consulting",
-        "Software Development",
+        "HPC",
+        "Academia",
+        "Support",
         "People Manager"
       ],
       "categoryTypes": {
         "technical": [
-          "Data Science/ML/AI",
-          "Software Development"
+          "HPC",
+          "Support"
         ],
         "sector": [
-          "Nonprofit"
+          "Academia"
         ],
         "role": [
-          "Consulting",
           "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3559,
+      "title": "Research Engagement Manager",
+      "company": "Xanadu",
+      "location": "Toronto ON CA",
+      "city": "Toronto",
+      "state": "ON",
+      "country": "Canada",
+      "description": "As Research Engagement Manager you are our chief advocate to the research world: the bridge between the software and research we produce and the physicists and quantum scientists who should be building on it, publishing with it, and crediting it. You will own how we grow with researchers: the research-grade material, the relationships, the collaborations, and the loop that carries what you learn back into our software and our science.",
+      "url": "https://xanadu.careers.hibob.com/jobs/c8c28176-c858-4673-a08e-0d809b04efbb",
+      "posted": "2026-11-29",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Quantum Computing",
+        "Industry",
+        "Training/Education"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Quantum Computing",
+          "Training/Education"
+        ],
+        "sector": [
+          "Industry"
         ]
       }
     },
@@ -135,44 +169,6 @@
       }
     },
     {
-      "id": 3555,
-      "title": "Director, Research Computing, Data & Technology",
-      "company": "Harvard Pilgrim Health Care Institute",
-      "location": "Boston MA USA",
-      "city": "Boston",
-      "state": "MA",
-      "country": "USA",
-      "description": "This individual is responsible for developing and executing the Institute's research technology strategy and oversight of research computing, research technology, data enablement, and related support staff. The position directly supervises a team of four and is expected to provide leadership and oversight for research technology initiatives, including evaluating and, where warranted, redesigning the roles, structure, and responsibilities of this team to align with the Institute's research technology strategy. Key Responsibilties/Duties: Provide strategic leadership and maintain a multi-year roadmap for research computing, data management, analytics, AI, and digital research enablement.",
-      "url": "https://point32health.wd5.myworkdayjobs.com/en-US/THP/details/Director--Research--Computing--Data---Technology_R9552",
-      "posted": "2026-11-08",
-      "submitted": true,
-      "featured": false,
-      "categories": [
-        "Cloud",
-        "HPC",
-        "Nonprofit",
-        "Data Management/Governance",
-        "Biomedical",
-        "People Manager"
-      ],
-      "categoryTypes": {
-        "technical": [
-          "Cloud",
-          "HPC",
-          "Data Management/Governance"
-        ],
-        "sector": [
-          "Nonprofit"
-        ],
-        "domain": [
-          "Biomedical"
-        ],
-        "role": [
-          "People Manager"
-        ]
-      }
-    },
-    {
       "id": 3553,
       "title": "Lead, Geospatial Artificial Intelligence and Machine Learning",
       "company": "Yale University",
@@ -213,74 +209,6 @@
       }
     },
     {
-      "id": 3549,
-      "title": "HPC & AI Workload Management Team Lead (HPC Engineer 2/3)",
-      "company": "Los Alamos National Laboratory",
-      "location": "Los Alamos NM USA",
-      "city": "Los Alamos",
-      "state": "NM",
-      "country": "USA",
-      "description": "As a member of a small team, you will play a direct role in operating production systems, managing HPC scheduling and resource allocation, and improving system reliability and efficiency. We are a small team, and each member plays a direct role in operating our production systems. We are seeking an experienced professional in HPC scheduling and resource management to lead the team in ensuring the reliable operation of our production systems, which include:",
-      "url": "https://lanl.jobs/search/jobdetails/hpc--ai-workload-management-team-lead-hpc-engineer-23/9b4f3de1-58ec-448d-b74e-b788f059c17a",
-      "posted": "2026-10-09",
-      "submitted": false,
-      "featured": false,
-      "categories": [
-        "Data Science/ML/AI",
-        "HPC",
-        "Public sector",
-        "IC Leadership",
-        "Ops/Automation"
-      ],
-      "categoryTypes": {
-        "technical": [
-          "Data Science/ML/AI",
-          "HPC",
-          "Ops/Automation"
-        ],
-        "sector": [
-          "Public sector"
-        ],
-        "role": [
-          "IC Leadership"
-        ]
-      }
-    },
-    {
-      "id": 3526,
-      "title": "Associate Chief Information Officer, Research Information Technology",
-      "company": "UMass Amherst",
-      "location": "Amherst MA USA",
-      "city": "Amherst",
-      "state": "MA",
-      "country": "USA",
-      "description": "Reporting to the Chief Information Officer, the Associate Chief Information Officer, Research Information Technology (ACIO) provides executive leadership for the institution’s research technology portfolio, with responsibility for long-range planning across research applications, research computing, research data management, secure data and computing environments, and the strategic adoption of advanced technologies. Lead and develop teams delivering research applications, research computing, secure data services, research software engineering, and related support functions, with clear roles, expectations, and professional growth pathways.",
-      "url": "https://wittkieffer.com/positions/a1wun000001hwbrmay",
-      "posted": "2026-10-04",
-      "submitted": false,
-      "featured": false,
-      "categories": [
-        "Cloud",
-        "HPC",
-        "Academia",
-        "Data Management/Governance",
-        "Executive"
-      ],
-      "categoryTypes": {
-        "technical": [
-          "Cloud",
-          "HPC",
-          "Data Management/Governance"
-        ],
-        "sector": [
-          "Academia"
-        ],
-        "role": [
-          "Executive"
-        ]
-      }
-    },
-    {
       "id": 3540,
       "title": "Associate Director, Laboratory Informatics Platforms",
       "company": "Alnylam Pharmaceuticals",
@@ -310,80 +238,6 @@
         "domain": [
           "Biomedical",
           "Core Facility"
-        ],
-        "role": [
-          "People Manager"
-        ]
-      }
-    },
-    {
-      "id": 3536,
-      "title": "Associate Director, Research Technology & Scientific Computing",
-      "company": "Otsuka",
-      "location": "Boston MA USA",
-      "city": "Boston",
-      "state": "MA",
-      "country": "USA",
-      "description": "The successful candidate will be a trusted technology partner to scientists and R&D leaders, translating evolving research priorities into roadmaps, capabilities, and measurable outcomes. Translate scientific priorities and emerging opportunities into an integrated roadmap for laboratory technology, research applications, scientific computing, cloud and on-premises services, data flows, and supporting infrastructure. Lead the lifecycle, reliability, service health, supplier performance, and continual improvement of Research Technology capabilities.",
-      "url": "https://vhr-otsuka.wd1.myworkdayjobs.com/en-US/External/job/Boston-MA/Associate-Director--Research-Technology---Scientific-Computing_R12872-1",
-      "posted": "2026-10-04",
-      "submitted": false,
-      "featured": false,
-      "categories": [
-        "Cloud",
-        "Data Science/ML/AI",
-        "HPC",
-        "Industry",
-        "Biomedical",
-        "People Manager"
-      ],
-      "categoryTypes": {
-        "technical": [
-          "Cloud",
-          "Data Science/ML/AI",
-          "HPC"
-        ],
-        "sector": [
-          "Industry"
-        ],
-        "domain": [
-          "Biomedical"
-        ],
-        "role": [
-          "People Manager"
-        ]
-      }
-    },
-    {
-      "id": 3530,
-      "title": "Associate Director, Technical Solutions",
-      "company": "Simon Fraser University",
-      "location": "Burnaby BC CA",
-      "city": "Burnaby",
-      "state": "BC",
-      "country": "Canada",
-      "description": "The Associate Director, Technical Solutions will lead a highly skilled team of technical professionals responsible for specialized education solutions, computing infrastructure, instructional technologies, laboratories, and research computing environments across a complex, multi-campus setting. This role offers the opportunity to shape technical strategy, strengthen education and research computing capacity, and guide the continued evolution of services that support academic and research excellence. Working closely with academic leaders, researchers, and technical professionals, the Associate Director will provide strategic leadership in education technology, infrastructure planning, emerging technologies, cybersecurity, lifecycle management, and sustainable service models.",
-      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=SIMOFRAS&cws=37&rid=7345",
-      "posted": "2026-10-04",
-      "submitted": false,
-      "featured": false,
-      "categories": [
-        "Cloud",
-        "HPC",
-        "Academia",
-        "Ops/Automation",
-        "Support",
-        "People Manager"
-      ],
-      "categoryTypes": {
-        "technical": [
-          "Cloud",
-          "HPC",
-          "Ops/Automation",
-          "Support"
-        ],
-        "sector": [
-          "Academia"
         ],
         "role": [
           "People Manager"
@@ -421,40 +275,6 @@
         ],
         "role": [
           "Executive"
-        ]
-      }
-    },
-    {
-      "id": 3547,
-      "title": "Director for Emerging Technologies and Research",
-      "company": "Texas A&M University",
-      "location": "College Station TX USA",
-      "city": "College Station",
-      "state": "TX",
-      "country": "USA",
-      "description": "The role will be overseeing the HPRC research and user services effort; maintaining a high-quality user experience for faculty and researchers at Texas A&M and nationally; building and developing stronger research collaborations across campus and nationally; enabling the computational and data-enabled research projects of faculty, researchers and students by utilizing large and complex HPRC systems and data resources; researching and evaluating emerging technologies in advanced computing and AI; representing TAMU HPRC on local, regional and national events and activities. Directs and develops the HPRC User Services with a mission to provide new researchers a robust suite of support services for high-performance computing and big data analysis solutions.",
-      "url": "https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Director-for-Emerging-Technologies-and-Research_R-091459",
-      "posted": "2026-10-04",
-      "submitted": false,
-      "featured": false,
-      "categories": [
-        "Data Science/ML/AI",
-        "HPC",
-        "Academia",
-        "Support",
-        "People Manager"
-      ],
-      "categoryTypes": {
-        "technical": [
-          "Data Science/ML/AI",
-          "HPC",
-          "Support"
-        ],
-        "sector": [
-          "Academia"
-        ],
-        "role": [
-          "People Manager"
         ]
       }
     },
