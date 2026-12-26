@@ -1,7 +1,533 @@
 {
-  "generated": "2026-12-15T12:33:22.359246",
-  "count": 18,
+  "generated": "2026-12-26T12:50:03.808487",
+  "count": 30,
   "jobs": [
+    {
+      "id": 3574,
+      "title": "Assistant Director Lab’s Strategic IT Programs",
+      "company": "Cornell University",
+      "location": "Ithaca NY USA",
+      "city": "Ithaca",
+      "state": "NY",
+      "country": "USA",
+      "description": "The Cornell Lab of Ornithology is seeking a strategic and execution-focused Assistant Director, Lab’s Strategic IT Programs, to lead the coordinated planning, delivery and governance of IT initiatives supporting Lab-wide, cross-center, and center-led strategic programs, ensuring alignment with the Lab’s goals and IT Innovation Roadmap. Working closely with the Senior Technology Officer, center leadership, program owners, and technical teams, the Assistant Director will translate program objectives into technology requirements and actionable delivery plans; coordinate resources and dependencies; establish clear responsibilities, milestones, and measures of success; and provide visibility into progress, risks, and outcomes. The role will establish and manage technology governance and portfolio prioritization processes, helping leadership make informed decisions about investments, capacity, and competing demands.",
+      "url": "https://cornell.wd1.myworkdayjobs.com/CornellCareerPage/job/Ithaca-Tompkins-County/Assistant-Director-Lab-s-Strategic-IT-Programs_WDR-00061746-1",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Cloud",
+        "Academia",
+        "Product Manager",
+        "Project/Program Manager",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Cloud"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "Product Manager",
+          "Project/Program Manager",
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3563,
+      "title": "Assistant Vice President (AVP) of Research Computing Infrastructure",
+      "company": "Virginia Commonwealth University",
+      "location": "Richmond VA USA",
+      "city": "Richmond",
+      "state": "VA",
+      "country": "USA",
+      "description": "the Assistant Vice President (AVP) of Research Computing Infrastructure serves as the senior executive and chief architect responsible for VCU’s advanced research computing ecosystem. This executive provides strategic vision, leadership, and direction for design, deployment, expansion, and operational excellence of the university's research technology infrastructure. The role oversees advanced high-performance computing (HPC) environments, including GPU-accelerated platforms supporting artificial intelligence and machine learning (AI/ML), cloud-based research services, and enterprise research data storage solutions. Directly manages a highly specialized team of HPC infrastructure architects, Linux systems engineering leads, storage administrators, cloud engineers, and research facilitators.",
+      "url": "https://vcujobs.com/jobs/assistant-vice-president-avp-of-research-computing-infrastructure-vcu-main-campus-virginia-united-states",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Cloud",
+        "HPC",
+        "Storage",
+        "Academia",
+        "Data Management/Governance",
+        "Executive",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Cloud",
+          "HPC",
+          "Storage",
+          "Data Management/Governance"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "Executive",
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3575,
+      "title": "Associate Director - AI for Weather",
+      "company": "University of Chicago",
+      "location": "Chicago IL USA",
+      "city": "Chicago",
+      "state": "IL",
+      "country": "USA",
+      "description": "The Data Science Institute's AI for Climate (AICE) research initiative seeks an Associate Director to support and advance the operational, programmatic, and people-management functions of the initiative. Reporting to the Director of AI for Weather, the Associate Director serves as a key operational leader responsible for the day-to-day execution of the initiative's research and administrative programs, team coordination, stakeholder engagement, and budget oversight. The role oversees program strategy, stakeholder engagement, and cross-institutional convening for one or more lead project efforts, while overseeing communications and providing higher-level continuity across the broader HCWF/AICE portfolio. Assists the Director in overseeing hiring, performance evaluation, and professional development for initiative staff, in coordination with DSI HR and administrative leadership.",
+      "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Associate-Director---AI-for-Weather_JR34948",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Data Science/ML/AI",
+        "Academia",
+        "Project/Program Manager",
+        "Weather/Climate",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Data Science/ML/AI"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "Project/Program Manager",
+          "People Manager"
+        ],
+        "domain": [
+          "Weather/Climate"
+        ]
+      }
+    },
+    {
+      "id": 3567,
+      "title": "Associate Director of Research Information Technology Services",
+      "company": "Ohio State University",
+      "location": "Columbus OH USA",
+      "city": "Columbus",
+      "state": "OH",
+      "country": "USA",
+      "description": "The Associate Director develops, implements and administers, the strategic direction of college-level research information technology services including research computing and data services, research IT risk management, and college research IT regulatory compliance. This role includes coordinating college specific research solutions for ASC faculty, managing the architecture and provisioning of cutting-edge computational infrastructure, high-performance computing environments, advanced data storage and archival systems, specialized laboratory technologies, cloud-based research platforms, building custom networking and data storage services, facilitating the use of AI and other IT innovations in the college research space.",
+      "url": "https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Associate-Director-of-Research-Information-Technology-Services_R163322",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Cloud",
+        "HPC",
+        "Storage",
+        "Academia",
+        "Data Management/Governance",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Cloud",
+          "HPC",
+          "Storage",
+          "Data Management/Governance"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3565,
+      "title": "Chief Research Data Officer",
+      "company": "Dana-Farber Cancer Institute",
+      "location": "Boston MA USA",
+      "city": "Boston",
+      "state": "MA",
+      "country": "USA",
+      "description": "The Chief Research Data Officer (CRDO) is the senior executive accountable for building and operating research data infrastructure at institutional scale. The Research Data Office, which is led by the CRDO, spans five functions: research data platforms and engineering; research computing and secure environments, including significant HPC and hybrid capability; data commons and analysis platforms providing user-facing tools for discovery and reuse of research data; implementation of governance and compliance workflows; and investigator enablement and user services. The CRDO provides executive oversight of research data strategy and governance implementation, establishes the roadmap for platforms and secure research environments, and ensures institutional capabilities operate under disciplined operating models and compliance controls.",
+      "url": "https://careers.dana-farber.org/job/2789/chief-research-data-officer-research-administration-us-ma-boston-450-brookline-ave/",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Cloud",
+        "HPC",
+        "Academia",
+        "Data Management/Governance",
+        "Executive",
+        "Biomedical",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Cloud",
+          "HPC",
+          "Data Management/Governance"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "Executive",
+          "People Manager"
+        ],
+        "domain": [
+          "Biomedical"
+        ]
+      }
+    },
+    {
+      "id": 3569,
+      "title": "Computational Scientist & Service Delivery Manager",
+      "company": "University of Chicago",
+      "location": "Chicago IL USA",
+      "city": "Chicago",
+      "state": "IL",
+      "country": "USA",
+      "description": "The person in this position will serve as a multi-disciplinary technical expert in supporting and advising faculty on using AI, High-Performance Computing (HPC), and related technologies for their research. The successful candidate will combine technical expertise, faculty engagement, and responsibility for delivering high-quality research computing services. They will also hire, mentor and manage a team of talented UChicago students who assist with user and project support. Partner with faculty and research groups, by serving as a domain expert, to identify, develop, and implement computational solutions that advance their research. Troubleshoot, compile, debug, profile, optimize, and port scientific applications and computational workflows on AI and HPC systems.",
+      "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Computational-Scientist---Service-Delivery-Manager_JR35503",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Data Science/ML/AI",
+        "HPC",
+        "Academia",
+        "Support",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Data Science/ML/AI",
+          "HPC",
+          "Support"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3562,
+      "title": "Developer Relations Manager, Higher Education and Research - Foundational AI",
+      "company": "NVIDIA",
+      "location": "Toronto ON CA",
+      "city": "Toronto",
+      "state": "ON",
+      "country": "Canada",
+      "description": "In this role, you will work directly with top researchers building frontier AI systems, including large language models, multimodal models, reasoning systems, training methods, inference systems, model serving, and scalable AI infrastructure. You will help researchers adopt NVIDIA’s AI and accelerated computing platforms to push the boundaries of model performance, efficiency, and scale. Serve as a trusted technical advisor to leading academic AI labs working on foundation models, LLMs, multimodal AI, reasoning, training, inference, and AI systems. Identify high-impact research workloads where NVIDIA software, systems, and accelerated computing platforms can advance model performance, scale, and efficiency. Engage principal investigators, postdocs, graduate researchers, and lab leadership to understand research goals, technical blockers, infrastructure needs, and collaboration opportunities.",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Developer-Relations-Manager--Higher-Education-and-Research---Foundational-AI_JR2023172",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Data Science/ML/AI",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Industry",
+        "Training/Education"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Data Science/ML/AI",
+          "Deep Learning",
+          "Natural Language Processing",
+          "Training/Education"
+        ],
+        "sector": [
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": 3572,
+      "title": "Director, Machine Learning, Virtual Cell Initiative",
+      "company": "Arc Institute",
+      "location": "Palo Alto CA USA",
+      "city": "Palo Alto",
+      "state": "CA",
+      "country": "USA",
+      "description": "We are searching for an innovative scientific leader experienced in building predictive models based on single-cell genomic data. The chosen candidate will spearhead the development and application of advanced machine learning models tailored for perturbative gene expression modeling, in the context of Arc’s virtual cell initiative. Lead/build a team of 6 ML research scientists and engineers augmented with undergrad/masters/PhD students to contribute to the development of a state-of-the-art foundation model and agentic framework for understanding how cells respond to perturbations. Work in an active learning loop with Arc’s wet lab scientists to shape the world's largest and most diverse set of single cell training data across many cell contexts.",
+      "url": "https://job-boards.greenhouse.io/arcinstitute/jobs/5982590004",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Data Science/ML/AI",
+        "Deep Learning",
+        "Nonprofit",
+        "Biomedical",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Data Science/ML/AI",
+          "Deep Learning"
+        ],
+        "sector": [
+          "Nonprofit"
+        ],
+        "domain": [
+          "Biomedical"
+        ],
+        "role": [
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3564,
+      "title": "Director/Sr. Director of Center for High Performance Computing",
+      "company": "University of Utah",
+      "location": "Salt Lake City UT USA",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "country": "USA",
+      "description": "The Director of CHPC will provide visionary leadership, experience, strategic direction, and execution guidance to shape the future research computing and data cyberinfrastructure across the University of Utah. They will provide resource and budget planning, faculty support, and expertise in research computing and data. Strategic Leadership: Leads CPHC in development and implementation of research computing and data strategies for university-wide computing, cyberinfrastructure, and governance aligned with the University’s mission and vision.",
+      "url": "https://utah.peopleadmin.com/postings/210826",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "HPC",
+        "Academia",
+        "Data Management/Governance",
+        "Executive",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "HPC",
+          "Data Management/Governance"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "Executive",
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3570,
+      "title": "Platform Owner (Research Compute & Storage)",
+      "company": "Macquarie University",
+      "location": "Sydney NSW AU",
+      "city": "Sydney",
+      "state": "NSW",
+      "country": "Australia",
+      "description": "As Platform Owner (Research Compute & Storage), you will take end-to-end ownership of the University's research compute and storage platform, including our National Computational Infrastructure (NCI) partnership, the RONIN self-service research cloud, the Sirius cluster and associated research data storage. Reporting to the IT Infrastructure & Cloud Operations Manager, you will guide a team of three engineers (one Senior Infrastructure & Cloud Engineer and two Infrastructure & Cloud Engineers) and partner closely with the Research Digital Experience Lead and the wider Research Experience Domain. Developing and maintaining the research technology roadmap and backlog, aligning priorities with researcher demand, University research priorities and the Core Infrastructure portfolio plan, through a backlog-driven operating model rather than ticket-based delivery.",
+      "url": "https://mq.wd3.myworkdayjobs.com/CareersatMQ/job/Wallumattagal-Campus-Macquarie-University/Platform-Owner--Research-Compute---Storage-_R000025592",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Cloud",
+        "HPC",
+        "Storage",
+        "Academia",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Cloud",
+          "HPC",
+          "Storage"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3566,
+      "title": "Principal Deputy Associate Director (PDAD) for Computing",
+      "company": "Lawrence Livermore National Laboratory",
+      "location": "Livermore CA USA",
+      "city": "Livermore",
+      "state": "CA",
+      "country": "USA",
+      "description": "You will have broad responsibilities in helping lead the directorate, establishing objectives and setting long term goals, supporting the Laboratory's missions, and advancing computing capabilities. Represent PAD in all aspects of policy, planning, and management of the Computing directorate. Serve as a member of the Computing senior management team, providing critical strategic direction, tactical approaches, expertise, advice, and perspective on a broad range of directorate initiatives or current issues facing the directorate. Ensure that Computing financial and workforce resources are effectively applied to support current and future scientific and operational programmatic needs.",
+      "url": "https://jobs.smartrecruiters.com/LLNL/3743990017356536",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "HPC",
+        "Public sector",
+        "Executive",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "HPC"
+        ],
+        "sector": [
+          "Public sector"
+        ],
+        "role": [
+          "Executive",
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3576,
+      "title": "Research AI Training Lead",
+      "company": "University of Sydney",
+      "location": "Sydney NSW AU",
+      "city": "Sydney",
+      "state": "NSW",
+      "country": "Australia",
+      "description": "The Research AI Training Lead combines leadership of this training program with hands-on user enablement. Working with the research computing, data science and AI teams at SIH, SRC platform specialists and external partners, you will build scalable training, learning pathways, documentation and user support for researchers across every faculty. What you learn about where researchers get stuck will directly shape SIH and SRC platform planning. The Sydney Informatics Hub (SIH) AI in Research training program takes researchers from first considering AI in their work, through platform choice and onboarding, to confident, safe and effective independent use.",
+      "url": "https://usyd.wd105.myworkdayjobs.com/USYD_EXTERNAL_CAREER_SITE/job/Newtown/Research-AI-Training-Lead_0159620-1",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Data Science/ML/AI",
+        "HPC",
+        "Academia",
+        "IC Leadership",
+        "Training/Education"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Data Science/ML/AI",
+          "HPC",
+          "Training/Education"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "IC Leadership"
+        ]
+      }
+    },
+    {
+      "id": 3568,
+      "title": "Research Software Engineering Manager",
+      "company": "University of Chicago",
+      "location": "Chicago IL USA",
+      "city": "Chicago",
+      "state": "IL",
+      "country": "USA",
+      "description": "The Research Software Engineering Manager will lead our internal engineering team across our research initiatives. The successful candidate will both understand how to establish and nurture software development best practices and is also excited by the opportunity to build and grow a team in a dynamic academic environment. This position will entail a mix of project management (including scoping, talking with our partners, planning and reporting), development activities (code review, working with our engineers and data scientists to improve their skills) and direct contribution.",
+      "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Software-Engineering-Manager_JR35225",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Cloud",
+        "Data Science/ML/AI",
+        "Academia",
+        "Software Development",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Cloud",
+          "Data Science/ML/AI",
+          "Software Development"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3571,
+      "title": "Senior Manager, IT Applications - Research",
+      "company": "The Jackson Laboratory",
+      "location": "Bar Harbor ME USA",
+      "city": "Bar Harbor",
+      "state": "ME",
+      "country": "USA",
+      "description": "The Senior Manager, IT Applications - Research is responsible for the life cycle planning of Research IT hardware, software and cloud resources through selection, operation, refresh, migration, optimization, retirement and disposal. Specific core duties and responsibilities include management, planning and execution of a Development Operations (DevOps) strategy to ensure quality software deployments and overall application health and performance by formulating and deploying long-term strategic plans for acquiring and enabling efficient and cost effective Research IT solutions in support of faculty and research staff;",
+      "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Bar-Harbor-Maine/Senior-Manager--IT-Applications---Research_JR006309",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Cloud",
+        "Nonprofit",
+        "Ops/Automation",
+        "Biomedical",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Cloud",
+          "Ops/Automation"
+        ],
+        "sector": [
+          "Nonprofit"
+        ],
+        "domain": [
+          "Biomedical"
+        ],
+        "role": [
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3573,
+      "title": "Software Engineering Manager",
+      "company": "University of Chicago",
+      "location": "Chicago IL USA",
+      "city": "Chicago",
+      "state": "IL",
+      "country": "USA",
+      "description": "The Software Engineering Manager must manage multiple engineering teams, make well-informed engineering decisions and balance resources to help the organization achieve its strategic goals. You will be responsible for leading teams and individuals to achieve project objectives and helping individuals define their career paths and realize their goals. Lead team(s) of software engineers/ software engineers in test/ platform engineers and provide technical guidance and leadership for the team to follow best practices and deliver quality software timely while contributing to definitions of technical specifications and review implementation standards. Manage and lead the design of new systems, features, and tools.",
+      "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineering-Manager_JR35568",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Cloud",
+        "Academia",
+        "Software Development",
+        "Biomedical",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Cloud",
+          "Software Development"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "domain": [
+          "Biomedical"
+        ],
+        "role": [
+          "People Manager"
+        ]
+      }
+    },
     {
       "id": 3560,
       "title": "Assistant Director of Analytics and Data Science",
@@ -97,42 +623,6 @@
         ],
         "sector": [
           "Industry"
-        ]
-      }
-    },
-    {
-      "id": 3556,
-      "title": "Chief, Scientific Computing Branch",
-      "company": "National Library of Medicine",
-      "location": "Bethesda MD USA",
-      "city": "Bethesda",
-      "state": "MD",
-      "country": "USA",
-      "description": "The SCB Chief will be appointed to a position in the Senior Biomedical Research and Biomedical Product Assessment Service (SBRBPAS) and will lead a team of approximately 15 federal and contract staff and manage a budget of approximately $5 million. The SCB Chief will lead the design and development of scientific computing tools and next generation enterprise computational infrastructure to enable applied clinical informatics research and development. Directing all SCB activities, programs and staff as well as performing supervisory duties including mentoring staff, managing the budget, and conducting staff performance evaluations and training.",
-      "url": "https://hr.nih.gov/careers/open-positions/job-82812c22-a952-4a0c-ab1d-eee6ff326b77",
-      "posted": "2026-11-12",
-      "submitted": false,
-      "featured": false,
-      "categories": [
-        "Data Science/ML/AI",
-        "Public sector",
-        "Data Management/Governance",
-        "Biomedical",
-        "People Manager"
-      ],
-      "categoryTypes": {
-        "technical": [
-          "Data Science/ML/AI",
-          "Data Management/Governance"
-        ],
-        "sector": [
-          "Public sector"
-        ],
-        "domain": [
-          "Biomedical"
-        ],
-        "role": [
-          "People Manager"
         ]
       }
     },
@@ -241,40 +731,6 @@
         ],
         "role": [
           "People Manager"
-        ]
-      }
-    },
-    {
-      "id": 3548,
-      "title": "Associate Vice President of Research Computing",
-      "company": "Rice University",
-      "location": "Houston TX USA",
-      "city": "Houston",
-      "state": "TX",
-      "country": "USA",
-      "description": "Operationally, the AVP is responsible for developing effective service models, facilities, and capabilities that support the University's research enterprise. The role provides strategic leadership and oversight for the Center for Research Computing, ensuring efficient operations, effective communication with the Research Computing Committee, and strong alignment with partner organizations across the technology enterprise, including information security functions. The AVP partners closely with stakeholders across Rice University to understand the evolving computational needs of the research community and develop sustainable solutions that leverage on-campus infrastructure, cloud technologies, advanced storage, and emerging computing resources.",
-      "url": "https://wittkieffer.com/positions/a1wun000001yo3hmae",
-      "posted": "2026-10-04",
-      "submitted": false,
-      "featured": false,
-      "categories": [
-        "Cloud",
-        "HPC",
-        "Storage",
-        "Academia",
-        "Executive"
-      ],
-      "categoryTypes": {
-        "technical": [
-          "Cloud",
-          "HPC",
-          "Storage"
-        ],
-        "sector": [
-          "Academia"
-        ],
-        "role": [
-          "Executive"
         ]
       }
     },
@@ -479,46 +935,6 @@
         ],
         "role": [
           "People Manager"
-        ]
-      }
-    },
-    {
-      "id": 3535,
-      "title": "Principal Architect, AI & High Performance Systems",
-      "company": "KX",
-      "location": "New York NY USA",
-      "city": "New York",
-      "state": "NY",
-      "country": "USA",
-      "description": "This is a principal-level, hands-on architect role with the Forward Deployed Engineering Team at KX. You assess customer environments and design AI-enabled, high-performance data and analytics systems, deciding where KX can create material value across AI, real-time data processing, accelerated computing and infrastructure modernisation. Working with the most innovative Investment Banks, Hedge Funds Market Makers and exchanges globally, you define how KX and their wider technology estate should work together in this new era of technology disruption. You are the technical authority in the room, and the credibility of the architecture is yours to defend.",
-      "url": "https://kx.careers.hibob.com/jobs/a507b4e4-7007-46f2-b70a-306b2c8e2f1a",
-      "posted": "2026-10-04",
-      "submitted": false,
-      "featured": false,
-      "categories": [
-        "Cloud",
-        "Data Science/ML/AI",
-        "HPC",
-        "Finance",
-        "Industry",
-        "Consulting",
-        "IC Leadership"
-      ],
-      "categoryTypes": {
-        "technical": [
-          "Cloud",
-          "Data Science/ML/AI",
-          "HPC"
-        ],
-        "domain": [
-          "Finance"
-        ],
-        "sector": [
-          "Industry"
-        ],
-        "role": [
-          "Consulting",
-          "IC Leadership"
         ]
       }
     },
