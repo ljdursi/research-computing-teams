@@ -1,7 +1,37 @@
 {
-  "generated": "2026-12-26T12:50:03.808487",
-  "count": 30,
+  "generated": "2026-12-26T14:51:03.768470",
+  "count": 41,
   "jobs": [
+    {
+      "id": 3580,
+      "title": "AI Practice Lead",
+      "company": "REANNZ",
+      "location": "Various NZ",
+      "city": "",
+      "state": "",
+      "country": "New Zealand",
+      "description": "Research Education Advanced Network New Zealand (REANNZ) is seeking an AI Practice Lead to establish and lead its emerging AI practice, helping shape the future of artificial intelligence across Aotearoa New Zealand's research and education sector. This is an opportunity to build something from the ground up, influence national thinking and play a significant role in shaping how AI is understood and applied across Aotearoa. You'll work with a diverse range of organisations and communities, building relationships and creating opportunities to advance AI capability. From contributing to wider conversations on AI to guiding the development of innovative solutions, you'll help translate emerging opportunities into practical outcomes.",
+      "url": "https://www.reannz.co.nz/about/careers#ai-practice-lead",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Data Science/ML/AI",
+        "Public sector",
+        "IC Leadership"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Data Science/ML/AI"
+        ],
+        "sector": [
+          "Public sector"
+        ],
+        "role": [
+          "IC Leadership"
+        ]
+      }
+    },
     {
       "id": 3574,
       "title": "Assistant Director Lab’s Strategic IT Programs",
@@ -323,6 +353,76 @@
       }
     },
     {
+      "id": 3586,
+      "title": "Head of Data & Applications",
+      "company": "University of Glasgow",
+      "location": "Glasgow UK",
+      "city": "Glasgow",
+      "state": "",
+      "country": "UK",
+      "description": "The role will be responsible for ensuring that data and applications services for clinical trials remain efficient, sustainable, secure and compliant throughout GCTU’s transformation, while maintaining delivery of operational commitments, service levels and organisational key performance indicators. As a senior strategic leader, you will oversee multidisciplinary teams responsible for data management and software development activities, ensuring alignment of technology investments and delivery models with organisational strategy and future clinical trials requirements. Lead the development of future operating models for Data Management and Software Development services, ensuring that organisational structures, roles, skills and resources evolve appropriately to support technological transformation, operational efficiency and long-term sustainability.",
+      "url": "https://www.jobs.gla.ac.uk/job/head-of-data-and-applications-5995624",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Academia",
+        "Data Management/Governance",
+        "Software Development",
+        "Biomedical",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "sector": [
+          "Academia"
+        ],
+        "technical": [
+          "Data Management/Governance",
+          "Software Development"
+        ],
+        "domain": [
+          "Biomedical"
+        ],
+        "role": [
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3587,
+      "title": "Head, AI for Medicines Safety",
+      "company": "Medicines and Healthcare products Regulatory Agency",
+      "location": "London UK",
+      "city": "London",
+      "state": "",
+      "country": "UK",
+      "description": "This is an exciting opportunity to lead the MHRA's “Beyond ADMET: AI for Medicines Safety” regulatory sandbox. This strategic regulatory science initiative will explore how AI can improve the prediction of absorption, distribution, metabolism, excretion and toxicity (ADMET) outcomes integrating clinical and real-world data to support safer, faster and more efficient medicines development, ultimately strengthening patient safety.",
+      "url": "https://www.jobs.ac.uk/job/DTY804/head-ai-for-medicines-safety",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Data Science/ML/AI",
+        "Public sector",
+        "Biomedical",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Data Science/ML/AI"
+        ],
+        "sector": [
+          "Public sector"
+        ],
+        "domain": [
+          "Biomedical"
+        ],
+        "role": [
+          "People Manager"
+        ]
+      }
+    },
+    {
       "id": 3570,
       "title": "Platform Owner (Research Compute & Storage)",
       "company": "Macquarie University",
@@ -389,6 +489,144 @@
       }
     },
     {
+      "id": 3585,
+      "title": "Product Engineering Lead",
+      "company": "REANNZ",
+      "location": "Various NZ",
+      "city": "",
+      "state": "",
+      "country": "New Zealand",
+      "description": "We're partnering with REANNZ to find a Product Engineering Lead who can lead a small software engineering team and help shape the technology supporting New Zealand's research and education sector. You'll lead and develop a team of four software engineers, providing direction, support and guidance while helping shape the team's priorities and longer-term technical direction. The role has a strong people leadership focus, but you'll also bring the technical experience to guide architecture, challenge ideas and work alongside the team when needed. You'll collaborate with product, solutions and systems teams, as well as external partners and researchers, to understand their needs and translate these into practical software solutions.",
+      "url": "https://nz.seek.com/job/96326327",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Public sector",
+        "Software Development",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "sector": [
+          "Public sector"
+        ],
+        "technical": [
+          "Software Development"
+        ],
+        "role": [
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3577,
+      "title": "Program Manager, AI for Weather",
+      "company": "University of Chicago",
+      "location": "Chicago IL USA",
+      "city": "Chicago",
+      "state": "IL",
+      "country": "USA",
+      "description": "The University of Chicago's Human-Centered Weather Forecasting (HCWF) initiative and AI for Climate Initiative (AICE) seek a Program Manager to manage the day-to-day execution and strategic coordination of the group's portfolio of research and industry-facing programs. This portfolio currently includes engagements with foundations and industry leaders, constituting an interdisciplinary, multi-institutional effort focused on AI weather and sub-seasonal-to-seasonal forecasting for the tropics. This role will work closely with faculty leads and reports to the Director of AI for Weather to ensure programs are delivered on time, on budget, and in a manner that supports the group's scientific and policy goals. Specifically, the Program Manager serves as the primary program-management point of contact across the group's active initiatives.",
+      "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Program-Manager--AI-for-Weather_JR35237",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Data Science/ML/AI",
+        "Academia",
+        "Project/Program Manager",
+        "Weather/Climate"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Data Science/ML/AI"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "Project/Program Manager"
+        ],
+        "domain": [
+          "Weather/Climate"
+        ]
+      }
+    },
+    {
+      "id": 3578,
+      "title": "Programme Manager - Scientific Computing",
+      "company": "ELIXIR",
+      "location": "Hinxton UK",
+      "city": "Hinxton",
+      "state": "",
+      "country": "UK",
+      "description": "ELIXIR, the European research infrastructure for life science data, is looking for a research computing professional with life sciences experience to lead the programme of work across our Compute and Tools Platforms and relevant Horizon Europe projects. Set priorities and develop technical roadmaps for scientific computing. Coordinate experts across ELIXIR’s Platforms, Communities and Nodes to deliver the ELIXIR Scientific Programme. Line-manage and mentor Science and Technical Officers, and deputise for the Chief Technical Officer when needed.",
+      "url": "https://embl.wd103.myworkdayjobs.com/EMBL/job/Hinxton-Cambridgeshire/Programme-Manager---Scientific-Computing_JR4892",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Cloud",
+        "HPC",
+        "Academia",
+        "Project/Program Manager",
+        "Biomedical",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Cloud",
+          "HPC"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "Project/Program Manager",
+          "People Manager"
+        ],
+        "domain": [
+          "Biomedical"
+        ]
+      }
+    },
+    {
+      "id": 3582,
+      "title": "Radio Astronomy Pipeline Integration Lead - SKA-Low Telescope",
+      "company": "CSIRO",
+      "location": "Perth WA AU",
+      "city": "Perth",
+      "state": "WA",
+      "country": "Australia",
+      "description": "As the SKA-Low Radio Astronomy Pipeline Integration Lead, you will play a key role in coordinating the integration of multiple Science Data Processing (SDP) pipelines, bringing them into a working, deployable state. Drawing on your expertise in radio astronomy data processing, you will help validate these pipelines against scientific requirements, establish meaningful quality criteria and performance benchmarks, and coordinate iterative improvements to support the telescope's scientific objectives. Working closely with Product Managers, Architects, software development teams and stakeholders across Science Commissioning and Science Operations, you will help align technical requirements, resolve integration challenges and coordinate development priorities. You will also provide technical leadership to a small team, supporting the delivery of reliable batch processing pipelines in collaboration with internationally distributed teams.",
+      "url": "https://jobs.csiro.au/job/Perth%2C-WA-Radio-Astronomy-Pipeline-Integration-Lead-SKA-Low-Telescope/1371966866/",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Data Systems",
+        "Academia",
+        "IC Leadership",
+        "Software Development",
+        "Astro"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Data Systems",
+          "Software Development"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "IC Leadership"
+        ],
+        "domain": [
+          "Astro"
+        ]
+      }
+    },
+    {
       "id": 3576,
       "title": "Research AI Training Lead",
       "company": "University of Sydney",
@@ -423,6 +661,98 @@
       }
     },
     {
+      "id": 3583,
+      "title": "Research Computing Service Lead",
+      "company": "University of Sheffield",
+      "location": "Sheffield UK",
+      "city": "Sheffield",
+      "state": "",
+      "country": "UK",
+      "description": "The Research Computing Service Lead manages the Research Computing Support team and is accountable for the day-to-day operation, performance, and continuous improvement of the services that give researchers access to this infrastructure. Reporting to the Head of Product for Research and Innovation IT, this is a leadership role focused on building and developing a high-performing support team, ensuring researchers have reliable access to the tools and platforms they need, identifying and delivering operational service improvements, and acting as a visible, trusted point of contact for PIs and research group leaders. The role requires sound knowledge of research computing processes to engage credibly with PIs, researchers and technical colleagues, though day-to-day technical delivery sits with the team rather than the Service Lead.",
+      "url": "https://university-of-sheffield.contactrh.com/jobs/11046/44631729",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "HPC",
+        "Academia",
+        "Support",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "HPC",
+          "Support"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3584,
+      "title": "Research Computing User Engagement Manager",
+      "company": "University of Bristol",
+      "location": "Bristol UK",
+      "city": "Bristol",
+      "state": "",
+      "country": "UK",
+      "description": "You'll have the opportunity to engage with external academic users of Isambard-AI, Isambard 3, the upcoming AI Data Facility and future projects that the BriCS team deliver. You’ll be the bridge between the BriCS team, current and future academic users and our stakeholders; fostering relationships, understanding challenges and enhancing ongoing user engagement. Working within our user engagement team and closely integrating with the User Services workstream in our Technical Team, you will develop and deliver a user engagement strategy to understand, analyse and communicate the demand for research computing resources to support and enhance ongoing user engagement and the strategic development and enhanced delivery of our services.",
+      "url": "https://www.jobs.ac.uk/job/DUB201/research-computing-user-engagement-manager",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "HPC",
+        "Academia",
+        "Support"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "HPC",
+          "Support"
+        ],
+        "sector": [
+          "Academia"
+        ]
+      }
+    },
+    {
+      "id": 3579,
+      "title": "Research Data Collections Manager",
+      "company": "Australian National University",
+      "location": "Canberra ACT AU",
+      "city": "Canberra",
+      "state": "ACT",
+      "country": "Australia",
+      "description": "Oversee the newly created, second Data Collections team and its work to support the management, sharing and long-term usability of data across the NCI community. Guided by FAIR data principles, this includes enabling data sharing on high-performance compute and data (HPC/D) platforms, improving tools and approaches for managing and discovering data, and embedding scalable data practices across NCI data collections. A key responsibility of the team is to deliver on the recent National Digital Research Infrastructure (NDRI) project grants, particularly on the Australian AI Data Platform project in collaboration with ARDC and Pawsey. You will be building and leading a small team and working closely with other team leads, so it is essential that you are able to work with others, mentor staff, contribute to varied projects as needed, and balance ongoing maintenance and support with the scoping and delivery of new projects and longer-term priorities.",
+      "url": "https://jobs.anu.edu.au/jobs/research-data-collections-manager-canberra-act-act-australia",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "HPC",
+        "Academia",
+        "Data Management/Governance",
+        "People Manager"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "HPC",
+          "Data Management/Governance"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "People Manager"
+        ]
+      }
+    },
+    {
       "id": 3568,
       "title": "Research Software Engineering Manager",
       "company": "University of Chicago",
@@ -453,6 +783,40 @@
         ],
         "role": [
           "People Manager"
+        ]
+      }
+    },
+    {
+      "id": 3581,
+      "title": "Scientific Programme Manager, EMBL AI Unit",
+      "company": "European Molecular Biology Laboratory",
+      "location": "Heidelberg DE",
+      "city": "Heidelberg",
+      "state": "DE",
+      "country": "",
+      "description": "As Scientific Programme Manager you will play a central role in establishing EMBL’s new AI Unit in Heidelberg and shaping its operations You will work closely with the Head of Unit and the AI coordination team to turn the unit’s strategy into a working organisation: setting priorities, building organisational structures and new career tracks, pursuing funding opportunities, and establishing and supporting institutional partnerships. Day to day, this covers the Unit’s budget, recruitment and onboarding, its regular meetings, and support for joint grant applications and external collaborations. In addition, you will manage selected activities that extend AI to all EMBL sites, such as the AI research seminar series and retreats. The position suits an experienced scientific manager or a scientist who wants to move into science management and strategy, and it will grow in scope as the Unit grows.",
+      "url": "https://embl.wd103.myworkdayjobs.com/EMBL/job/Heidelberg/Scientific-Programme-Manager--EMBL-AI-Unit_JR5048",
+      "posted": "2026-12-26",
+      "submitted": false,
+      "featured": false,
+      "categories": [
+        "Data Science/ML/AI",
+        "Academia",
+        "Project/Program Manager",
+        "Biomedical"
+      ],
+      "categoryTypes": {
+        "technical": [
+          "Data Science/ML/AI"
+        ],
+        "sector": [
+          "Academia"
+        ],
+        "role": [
+          "Project/Program Manager"
+        ],
+        "domain": [
+          "Biomedical"
         ]
       }
     },
