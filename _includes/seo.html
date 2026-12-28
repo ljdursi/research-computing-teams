@@ -1,0 +1,29 @@
+{%- comment -%}
+  Canonical URL, robots, description and Open Graph tags, shared by all three
+  head includes. The host serves pages without ".html", so strip it here (and
+  in sitemap.xml and newsletter_issues.rss) to keep every signal on one URL.
+{%- endcomment -%}
+{%- assign canonical_path = page.url | remove: "index.html" | remove: ".html" -%}
+{%- assign canonical_url = site.url | append: canonical_path -%}
+{%- if page.collection == "newsletter_issues" -%}
+  {%- if page.description -%}
+    {%- assign seo_description = page.description -%}
+  {%- elsif page.subtitle -%}
+    {%- assign seo_description = page.subtitle -%}
+  {%- else -%}
+    {%- assign seo_description = page.content | strip_html | normalize_whitespace | truncate: 200 | prepend: ": " | prepend: page.title | prepend: "Research Computing Teams " -%}
+  {%- endif -%}
+{%- else -%}
+  {%- assign seo_description = page.description | default: page.subtitle | default: page.headline | default: site.description -%}
+{%- endif -%}
+{%- assign seo_description = seo_description | strip_html | normalize_whitespace -%}
+{%- if page.url == "/404.html" %}
+  <meta name="robots" content="noindex" />
+{%- else %}
+  <link rel="canonical" href="{{ canonical_url }}" />
+  <meta name="robots" content="index,follow" />
+{%- endif %}
+  <meta name="description" content="{{ seo_description | escape_once }}" />
+  <meta property="og:url" content="{{ canonical_url }}" />
+  <meta property="og:title" content="{{ page.title | default: site.title | escape_once }}" />
+  <meta property="og:description" content="{{ seo_description | escape_once }}" />

@@ -9,7 +9,7 @@ sitemap:
     {% unless post.published == false %}
     <url>
       <loc>{{ site.url }}{{ post.url | remove: ".html" }}</loc>
-      <lastmod>{{ post.last_modified_at | date: '%Y-%m-%d' }}</lastmod>
+      <lastmod>{{ post.updated | default: post.date | date: '%Y-%m-%d' }}</lastmod>
       {% if post.sitemap.changefreq %}
       <changefreq>{{ post.sitemap.changefreq }}</changefreq>
       {% else %}
@@ -23,7 +23,7 @@ sitemap:
     {% unless post.published == false %}
     <url>
       <loc>{{ site.url }}{{ post.url | remove: ".html" }}</loc>
-      <lastmod>{{ post.last_modified_at | date: '%Y-%m-%d' }}</lastmod>
+      <lastmod>{{ post.updated | default: post.date | date: '%Y-%m-%d' }}</lastmod>
       {% if post.sitemap.changefreq %}
         <changefreq>{{ post.sitemap.changefreq }}</changefreq>
       {% else %}
@@ -47,8 +47,7 @@ sitemap:
         {% continue %}
     {% endif %}
     <url>
-      <loc>{{ site.url }}{{ page.url | remove: "index.html" }}</loc>
-      <lastmod>{{ page.last_modified_at | date: '%Y-%m-%d' }}</lastmod>
+      <loc>{{ site.url }}{{ page.url | remove: "index.html" | remove: ".html" }}</loc>
       <changefreq>weekly</changefreq>
     </url>
   {% endfor %}

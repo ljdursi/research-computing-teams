@@ -15,7 +15,7 @@ layout: null
           
                        {{ post.content | xml_escape }}</description>
           <pubDate>{{ post.date | date_to_xmlschema }}</pubDate>
-          <link>{{ post.url | absolute_url }}</link>
+          <link>{{ post.url | remove: '.html' | absolute_url }}</link>
           <guid isPermaLink="true">{{ post.url | absolute_url }}</guid>
           {% if post.hero_img %}
               <enclosure>{{ post.hero_img | absolute_url }}</enclosure>
