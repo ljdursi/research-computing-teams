@@ -6,23 +6,11 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="{{ site.twitter.account }}">
   <meta name="twitter:creator" content="{{ site.twitter.account }}">
-  <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
-  {% if page.title %}
-  <meta property="og:title" content="{{ site.twitter.author }}: {{ page.title }}" />
-  {% else %}
-  <meta property="og:title" content="{{ site.title }}" />
-  {% endif %}
+  {% include seo.html %}
 
   <link rel="alternate" hreflang="en" type="application/rss+xml" title="Newsletter issues" href="{{ '/newsletter_issues.rss' | absolute_url }}">
 
   <meta property="og:site_name" content="{{ site.title }}" />
-  <meta
-    name="description"
-    content="
-  {% if page.headline %} {{page.headline}} 
-  {% else %}{{ site.description }} 
-  {% endif %}"
-  />
   {% if page.hero-img %}
     {% if page.hero-img contains '://' %}
       <meta property="og:image" content="{{ page.hero-img }}" />
@@ -35,16 +23,8 @@
     <meta property="og:image" content="{{ site.url }}/assets/images/logo_full.png" />
     <meta name="twitter:image" content="{{ site.url }}/assets/images/logo_full.png" />
   {% endif %}
-  <meta name="robots" content="index,follow" />
 
-  {% if page.layout == 'email' or page.layout == 'podcast' %}
-    <meta property="og:description" content="{{ page.subtitle }}" />
-  {% else %}
-  <meta
-    property="og:description"
-    content="{% if page.headline %}{{page.headline}}{% else %}{{ site.description }}{% endif %}"
-  />
-  {% endif %} {% if page.date %}
+  {% if page.date %}
   <meta
     property="article:published_time"
     content="{{ page.date | date_to_xmlschema }}"
