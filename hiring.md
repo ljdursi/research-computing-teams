@@ -9,6 +9,8 @@ Hiring and onboarding are some of the most common things people ask me about.  T
 
 None of this is rocket surgery, but it does take work.  This page puts what I've written about hiring in the order you'll need it, along with the best articles I've found from other people.
 
+My [job definition worksheet](https://docs.google.com/document/d/1XKOJ9CDMAwcgM-WCGP3_ccPlK_Y2td8w6Yz21ViDaeE/) goes with this page.  Make a copy, and fill it in with your team as you work through steps 2, 3 and 6.
+
 **In a hurry?**  Read these three:
 
 - [Begin with the end in mind]({{ site.baseurl }}/newsletter_issues/0135) - start from what a successful new hire looks like, and work backwards
@@ -31,7 +33,7 @@ From elsewhere:
 Picture someone who's been in the job for three to six months, and it's going really well.  What are they doing?  Work that out with your team before you write down a single requirement.  Then be ruthless about the "must-haves": if a good person could learn tool X in a couple of months, it isn't one.
 
 - [Defining the requirements before you hire]({{ site.baseurl }}/newsletter_issues/0060)
-- [Job definition worksheet](https://docs.google.com/document/d/1XKOJ9CDMAwcgM-WCGP3_ccPlK_Y2td8w6Yz21ViDaeE/) - my template for working through this (there's an [A4 version](https://docs.google.com/document/d/1D1MiWt2taKgueeg-ODAHPO9lDscf8l6ixlGz9tTWZXI/) too)
+- In the [worksheet](https://docs.google.com/document/d/1XKOJ9CDMAwcgM-WCGP3_ccPlK_Y2td8w6Yz21ViDaeE/): "What The Job Is" and "Success In The Job".  Start with what they'll be doing after four months, then work back to the first week.
 
 From elsewhere:
 
@@ -39,9 +41,10 @@ From elsewhere:
 
 ## 3. Work out how you'll evaluate people
 
-Do this before you write the ad.  If you can't tell whether someone meets a requirement, the requirement needs to change.  And if there's no answer to a question that would rule someone out, don't ask it.  For most of what you need to know, "tell me about a time when..." and a lot of follow-up questions will get you further than puzzle questions will.
+Do this before you write the ad.  Separate what people must already be able to do from what they need to show you they can learn, and decide how you'll check each one.  If you can't tell whether someone meets a requirement, the requirement needs to change.  And if there's no answer to a question that would rule someone out, don't ask it.  For most of what you need to know, "tell me about a time when..." and a lot of follow-up questions will get you further than puzzle questions will.
 
 - [Turning job requirements into interview questions]({{ site.baseurl }}/newsletter_issues/0061)
+- In the [worksheet](https://docs.google.com/document/d/1XKOJ9CDMAwcgM-WCGP3_ccPlK_Y2td8w6Yz21ViDaeE/): the two "Prerequisites" sections
 
 From elsewhere:
 
@@ -79,6 +82,7 @@ From elsewhere:
 You've already described what success looks like, so now plan the road there: what they need to learn, who they need to meet, and a series of small, real projects that get steadily bigger.
 
 - [Making an onboarding plan]({{ site.baseurl }}/newsletter_issues/0141)
+- In the [worksheet](https://docs.google.com/document/d/1XKOJ9CDMAwcgM-WCGP3_ccPlK_Y2td8w6Yz21ViDaeE/): the week-by-week and month-by-month goals, and how you'll support the new hire in getting there
 
 ## 7. Make it easier next time
 
