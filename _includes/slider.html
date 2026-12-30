@@ -3,7 +3,7 @@
   <div class="home-carousel owl-theme owl-carousel">
     {% for item in include.items %}
     <div class="slide-item text-center">
-      <div class="image-layer" data-background="{{item.background}}"></div>
+      <div class="image-layer" data-background="{{ site.baseurl }}{{ item.background }}"></div>
       <div class="auto-container">
         <div class="row clearfix">
           <div class="col-xl-12 col-lg-12 col-md-12 content-column">

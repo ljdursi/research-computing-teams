@@ -1,33 +1,71 @@
-on: 
+# Rebuilds the Pagefind search index used by /archive whenever content changes.
+# On pull requests it only checks that the site and index build.
+name: Update search index
+
+on:
   push:
     branches:
       - main
     paths:
-      - '_newsletter_issues/**'
+      - '**.md'
+      - '**.html'
+      - '_config.yml'
+      - 'Gemfile*'
+      - '.github/workflows/index.yml'
+  pull_request:
+    paths:
+      - '**.md'
+      - '**.html'
+      - '_config.yml'
+      - 'Gemfile*'
+      - '.github/workflows/index.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: search-index-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  index-markdowns:
+  index:
     runs-on: ubuntu-latest
-    name: Index newsletter issues
     steps:
-      - name: Checkout
-        uses: actions/checkout@v2
-      - name: Generate table of contents
-        uses: ./.github/actions/toc
-        id: toc
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
         with:
-          search_path: _newsletter_issues/
-          output_toml: output.toml
-      - name: Index files
-        uses: ljdursi/stork-index-action@v0.15
-        id: index
-        with:
-          input_toml: output.toml
-          index_loc: assets/index/index.st
-      - name: Commit changes
-        uses: EndBug/add-and-commit@v4
-        with:
-          author_name: ljdursi
-          message: "update index"
-          add: "assets/index/index.st"
-          ref: ${{env.GITHUB_REF}}
+          bundler-cache: true
+
+      - name: Build site
+        run: bundle exec jekyll build
+
+      # 1.3.0 returned nothing for some words (e.g. "strategy"); do not go back to it.
+      # The glob skips the icon-font demo pages under assets/.
+      - name: Build search index
+        run: |
+          rm -rf pagefind
+          npx --yes pagefind@1.6.0 --site _site --output-path pagefind \
+            --glob "{*.html,newsletter_issues/*.html,interviews/*.html}"
+
+      - name: Check every issue is indexed
+        run: |
+          issues=$(ls _newsletter_issues/*.md | wc -l)
+          pages=$(jq '.languages.en.page_count' pagefind/pagefind-entry.json)
+          echo "$issues issues, $pages pages indexed"
+          test "$pages" -ge "$issues"
+
+      - name: Commit index
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A pagefind
+          if git diff --cached --quiet; then
+            echo "Index unchanged"
+          else
+            git commit -m "Update search index"
+            git pull --rebase origin main
+            git push
+          fi

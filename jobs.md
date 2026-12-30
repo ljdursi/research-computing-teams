@@ -6,7 +6,7 @@ bgColor: "#1E63BD"
 bgImg: "/assets/images/pages/jobs.png"
 ---
 
-Research Computing is a tough field that combines the challenges of many disciplines, and managing research computing teams is a specialty. Here I keep track of jobs in that specialty; highlights are posted weekly in the Research Computing Teams [Newsletter](https://www.researchcomputingteams.org/archive)
+Research Computing is a tough field that combines the challenges of many disciplines, and managing research computing teams is a specialty. Here I keep track of jobs in that specialty; highlights are posted in the Research Computing Teams [Newsletter](https://www.researchcomputingteams.org/archive)
 
 Email me a job link to have it added to the job board for free; listings will appear once they have been approved for relevance and as non-spam. Jobs sent in by readers are featured at the top of the board for their first two weeks.  Jobs should have, as a responsibility, the managing of projects or products, or the leading or mentoring of people.
 
@@ -247,7 +247,7 @@ Email me a job link to have it added to the job board for free; listings will ap
     }
 
     container.innerHTML = filteredJobs.map(job => {
-      const postedDate = job.posted ? new Date(job.posted).toLocaleDateString() : '';
+      const postedDate = job.posted ? new Date(job.posted).toLocaleDateString(undefined, { timeZone: 'UTC' }) : '';
 
       return `
         <div class="job-item${job.submitted ? ' submitted' : ''}" id="job-${job.id}">
