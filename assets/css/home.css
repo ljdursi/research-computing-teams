@@ -34,7 +34,7 @@
 .rct-start li a,.rct-list li a{font-weight:600;line-height:1.4}
 .rct-start li p{font-size:16px;line-height:1.55;margin-top:4px}
 .rct-guides{margin-top:26px!important}
-.rct-guides a{display:inline-block;margin-left:18px;text-decoration:underline}
+.rct-guides a{display:inline-block;margin-right: 18px;text-decoration:underline}
 .rct-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}
 .rct-list li{padding:14px 0;border-bottom:1px solid #d8deea}
 .rct-more{display:inline-block;margin-top:20px;font-weight:600;text-decoration:underline}
