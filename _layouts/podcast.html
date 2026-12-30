@@ -6,7 +6,7 @@ layout: default
   <div class="container">
     <div class="row">
       <div class="col-xl-12">
-        <div class="page-title-content justify-content-start">
+        <div class="page-title-content issue-title-content">
           <h3 class="title text-white" id="email-title">
             {{page.title}}
           </h3>
@@ -19,10 +19,10 @@ layout: default
               <li class="breadcrumb-item"><a href="/">Home</a></li>
               <li class="breadcrumb-item"><a href="/archive">Archive</a></li>
               <li id="breadcrumb-email" class="breadcrumb-item active" aria-current="page">
+                {{ page.title | split: " - " | first }}
               </li>
             </ol>
           </nav>
-        </div>
       </div>
     </div>
   </div>

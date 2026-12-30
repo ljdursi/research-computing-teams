@@ -28,7 +28,7 @@ facilitation for research computing and data teams.
 
 ### The Newsletter
 
-Get the latest from Jonathan, and a weekly roundup of news relevant to research computing
+Get the latest from Jonathan, and a roundup of news relevant to research computing
 and data managers or those thinking of managing --- latest in management techniques, 
 research computing and data technology, product management, research community engagement, 
 and funding approaches.
@@ -38,7 +38,7 @@ and funding approaches.
 ### Resources
 
 I'm starting to put together specific resources distilled from advice in the newsletter.  
-The first is my quickstart guide ([PDF](/assets/pdfs/howto-one-on-ones.pdf), [epub](/assets/pdfs/howto-one-on-ones.epub)) to getting starting with one-on-ones, listing out daily steps and resources to get one-on-ones up and running over the course of a month.  More are coming!
+The first is my quickstart guide ([PDF](/assets/pdfs/howto-one-on-ones.pdf), [epub](/assets/pdfs/howto-one-on-ones.epub)) to getting starting with one-on-ones, listing out daily steps and resources to get one-on-ones up and running over the course of a month.
 
 ----{break}----
 
@@ -49,15 +49,6 @@ experienced leader facing a new challenge,
 [email me](mailto:jonathan@researchcomputingteams.org) or 
 [arrange a quick coaching call](https://calendly.com/jonathandursi/coaching-questions)
 to get some help.
-
-----{break}----
-
-### RCT Community
-
-Coming soon! We're setting up an online community so that RCT
-readers and community members can share knowledge between themselves.
-[Contact RCT](mailto:jonathan@researchcomputingteams.org) if you want
-to be an early participant.
 
 {% endcapture %}
 
