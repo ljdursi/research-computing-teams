@@ -1,0 +1,57 @@
+.rct-home{color:#1b2540;font-size:17px;line-height:1.6}
+.rct-home h1,.rct-home h2,.rct-home h3{color:#0b1533;letter-spacing:0}
+.rct-home h1{font-size:54px!important;line-height:1.12!important;font-weight:700;margin:0 0 22px}
+.rct-home h2{font-size:32px!important;line-height:1.25!important;font-weight:700;margin:0 0 28px}
+.rct-home h3{font-size:19px;line-height:1.35;font-weight:600;margin:0 0 16px;padding-bottom:12px;border-bottom:2px solid #1e63bd}
+.rct-home a{color:#174f9c}
+.rct-home a:hover{color:#0b1533;text-decoration:underline}
+.rct-home a:focus-visible,.rct-home button:focus-visible,.rct-home input:focus-visible{outline:3px solid #f0a020;outline-offset:2px}
+.rct-home ul{list-style:none;margin:0;padding:0}
+.rct-home p{margin:0}
+.rct-hero{background:#eaf1fb;padding:84px 0}
+.rct-hero-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:64px;align-items:center}
+.rct-hero .rct-lede{font-size:20px;line-height:1.6;max-width:36em;margin-bottom:26px}
+.signup-note{max-width:36em}
+.rct-home .signup-button,.footer .signup-button{display:inline-block;background:#1e63bd;color:#fff;font-weight:600;padding:13px 26px;border-radius:4px;margin-bottom:12px}
+.rct-home .signup-button:hover{background:#0b1533;color:#fff}
+.footer .signup-note{color:#c5cad6}
+.footer .signup-note a,.footer .signup-note strong{color:#fff}
+.footer .signup-note a{text-decoration:underline}
+.rct-home a.rct-latest{display:block;background:#17479a;color:#fff;padding:32px;border-radius:6px;text-decoration:none}
+.rct-home a.rct-latest:hover{background:#0b1533;color:#fff}
+.rct-latest span{display:block}
+.rct-label{font-size:15px;color:#cfe0fa;margin-bottom:10px}
+.rct-latest-title{font-size:25px;line-height:1.3;font-weight:700;margin-bottom:14px}
+.rct-latest-sub{font-size:15px;line-height:1.55;color:#e3ecfb;margin-bottom:18px}
+.rct-meta{display:block;font-size:14px;color:#56617c}
+.rct-latest .rct-meta{color:#cfe0fa}
+.rct-section{padding:76px 0}
+.rct-tint{background:#f4f6fa}
+.rct-start{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px}
+.rct-home li{display:block}
+.rct-home .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.rct-start li{margin-bottom:22px}
+.rct-start li a,.rct-list li a{font-weight:600;line-height:1.4}
+.rct-start li p{font-size:16px;line-height:1.55;margin-top:4px}
+.rct-guides{margin-top:26px!important}
+.rct-guides a{display:inline-block;margin-left:18px;text-decoration:underline}
+.rct-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}
+.rct-list li{padding:14px 0;border-bottom:1px solid #d8deea}
+.rct-more{display:inline-block;margin-top:20px;font-weight:600;text-decoration:underline}
+.rct-search{display:flex;margin:0 0 14px}
+.rct-search input{flex:1;min-width:0;height:48px;padding:0 14px;border:1px solid #8a94ab;border-right:0;border-radius:4px 0 0 4px;background:#fff;font-size:16px;color:#1b2540}
+.rct-search button{height:48px;padding:0 22px;border:0;border-radius:0 4px 4px 0;background:#1e63bd;color:#fff;font-weight:600}
+.rct-quote{margin:0}
+.rct-quote blockquote{font-size:21px;line-height:1.5;color:#0b1533;margin:0 0 12px;padding:0;border:0}
+.rct-quote figcaption{font-size:15px;color:#56617c}
+.rct-notice{max-width:36em;margin-bottom:14px!important}
+.rct-jobs-head{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-bottom:12px}
+.rct-home .rct-jobs-head h2{margin:0}
+.rct-home a.rct-button{background:#1e63bd;color:#fff;font-weight:600;padding:12px 22px;border-radius:4px}
+.rct-home a.rct-button:hover{background:#0b1533;color:#fff}
+.rct-jobs-status{margin-bottom:14px!important}
+.rct-jobs-status a{text-decoration:underline}
+.rct-jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px}
+@media(max-width:767px){.rct-jobs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:991px){.rct-hero-grid,.rct-two{grid-template-columns:minmax(0,1fr);gap:44px}.rct-start{grid-template-columns:minmax(0,1fr);gap:26px}.rct-hero,.rct-section{padding:52px 0}}
+@media(max-width:576px){.rct-home h1{font-size:37px!important}.rct-home h2{font-size:28px!important}.rct-hero .rct-lede{font-size:18px}.rct-guides a{display:block;margin:10px 0 0}.rct-home a.rct-latest{padding:24px}}

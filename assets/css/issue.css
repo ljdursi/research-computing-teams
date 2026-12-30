@@ -1,0 +1,34 @@
+/* Reading layout and contents for newsletter issues and interviews */
+.issue-layout{margin-top:64px;margin-bottom:90px}
+.issue-layout #email-content{max-width:700px;margin:0 auto;font-size:18px;line-height:1.7}
+.issue-layout #email-content p,.issue-layout #email-content li{font-size:18px;line-height:1.7}
+.issue-layout #email-content h1,.issue-layout #email-content h2,.issue-layout #email-content h3{scroll-margin-top:130px;line-height:1.3!important}
+.issue-toc-title{font-weight:600;font-size:16px;color:#0b1533;margin:0 0 10px}
+.issue-toc ul{list-style:none;margin:0;padding:0}
+.issue-toc li{display:block;margin:0}
+.issue-toc a{display:block;padding:7px 0 7px 14px;border-left:3px solid #d8deea;color:#46506a;font-size:15px;line-height:1.4}
+.issue-toc a:hover{color:#0b1533;text-decoration:underline}
+.issue-toc .is-sub a{padding-left:28px;font-size:14px}
+.issue-toc a[aria-current]{border-left-color:#1e63bd;color:#174f9c;font-weight:600}
+.issue-toc a:focus-visible,.issue-bar button:focus-visible{outline:3px solid #f0a020;outline-offset:2px}
+.issue-bar{display:none}
+@media(min-width:1100px){
+  .issue-layout.has-toc{display:grid;grid-template-columns:250px minmax(0,700px);gap:80px;align-items:start}
+  .issue-layout.has-toc #email-content{margin:0}
+  .issue-toc{position:sticky;top:140px;max-height:calc(100vh - 170px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#c3ccdd transparent}
+}
+@media(max-width:1099px){
+  .issue-layout{margin-top:44px}
+  .issue-toc{display:none}
+  .has-issue-bar .back-to-top,.has-issue-bar #scrollUp{display:none!important}
+  .has-issue-bar .footer-bottom-area{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+  .issue-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;background:#0b1533;padding-bottom:env(safe-area-inset-bottom)}
+  .issue-bar button{flex:1;min-height:52px;padding:0 16px;border:0;background:none;color:#fff;font-size:16px;font-weight:600}
+  .issue-bar button+button{border-left:1px solid #3a4568}
+  .issue-bar button:disabled{color:#8f99b5}
+  .issue-toc.is-open{display:block;position:fixed;z-index:89;left:0;right:0;bottom:calc(52px + env(safe-area-inset-bottom));max-height:65vh;overflow-y:auto;background:#fff;border-top:1px solid #d8deea;box-shadow:0 -8px 24px rgba(11,21,51,.18);padding:20px 20px 24px}
+  .issue-toc a{padding-top:11px;padding-bottom:11px;font-size:16px}
+  .issue-toc .is-sub a{font-size:15px}
+}
+@media print{.issue-toc,.issue-bar{display:none!important}}
+.issue-toc[hidden],.issue-bar[hidden]{display:none!important}

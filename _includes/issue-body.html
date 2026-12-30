@@ -1,0 +1,12 @@
+<div class="container issue-layout">
+  <nav class="issue-toc" id="issue-toc" aria-label="In this issue" hidden>
+    <p class="issue-toc-title">{{ include.label | default: "In this issue" }}</p>
+    <ul></ul>
+  </nav>
+  <div id="email-content" class="markdown-body">{{ content }}</div>
+</div>
+<div class="issue-bar" hidden>
+  <button type="button" data-toc-open aria-expanded="false" aria-controls="issue-toc">Contents</button>
+  <button type="button" data-toc-next>Next section</button>
+</div>
+<script src="{{ site.baseurl }}/assets/js/issue-toc.js"></script>

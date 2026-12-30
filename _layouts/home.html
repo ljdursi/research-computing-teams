@@ -1,49 +1,135 @@
 ---
 layout: default
 ---
+{% assign issues = site.newsletter_issues | where_exp: "i", "i.draft != true" | reverse %}
+{% assign latest = issues | first %}
+{% assign parts = latest.title | split: " - " %}
 
-{% include slider.html items=page.slider %}
+<div class="rct-home">
 
-<!-- About Section Start -->
-<section class="about-section anim-object2 anim-top-right pdt-150 pdb-150">
-  <div class="container">
-    <div class="row align-items-center">
-      <div class="col-md-12 col-xl-6">
-        <div
-          class="about-image-block mrb-lg-60 pr-xl-5 mb-5 mb-xl-0 d-flex align-items-center justify-content-center"
-        >
-          <img
-            class="obj-cover w-xl-100 logo-limit-w obj-center"
-            src="{{ site.baseurl }}/assets/images/logo.png"
-            width="553"
-            height="457"
-            alt=""
-          />
-        </div>
+  <section class="rct-hero">
+    <div class="container rct-hero-grid">
+      <div>
+        <h1>{{ page.headline }}</h1>
+        <p class="rct-lede">{{ page.lede | smartify }}</p>
+        {% if page.notice %}<p class="rct-notice"><strong>{{ page.notice }}</strong> In the meantime, the <a href="#jobs">job board</a> is still being maintained<span id="hero-jobs"></span>.</p>{% endif %}
+        {% include signup.html %}
       </div>
-      <div class="col-md-12 col-xl-6">
-        <div></div>
-        <h3 class="title-under-line mrb-70">
-          {{page.about.title.boldText}}&#x20;<span class="f-weight-400"
-            >{{page.about.title.regularText}}</span
-          >
-        </h3>
-        <h5 class="mrb-30 text-primary-color">{{page.about.subtitle}}</h5>
-        <p class="mrb-40 text-justify">{{page.about.description}}</p>
-        <!-- <div class="signature mrb-30"><img src="assets/images/about/signature.png" alt=""></div> -->
-        <a href="/about" class="cs-btn-one btn-gradient-color">Read More</a>
+      <a class="rct-latest" href="{{ latest.url | remove: '.html' }}">
+        <span class="rct-label">Latest issue</span>
+        <span class="rct-latest-title">{% if parts.size > 2 %}{{ parts | slice: 2, 9 | join: " - " }}{% else %}{{ latest.title }}{% endif %}</span>
+        <span class="rct-latest-sub">{{ latest.subtitle }}</span>
+        <span class="rct-meta">{{ parts[0] }}, {{ latest.date | date: "%-d %B %Y" }}</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="rct-section" id="jobs">
+    <div class="container">
+      <div class="rct-jobs-head">
+        <h2>Jobs leading research computing teams</h2>
+        <a class="rct-button" id="home-jobs-more" href="{{ site.baseurl }}/jobs">See all jobs</a>
+      </div>
+      <p class="rct-jobs-status"><span id="home-jobs-status"></span> Know of one that's missing? <a href="mailto:{{ site.email }}?subject=Job%20for%20the%20RCT%20job%20board">Send me the link</a> and I'll add it for free.</p>
+      <ul class="rct-list rct-jobs" id="home-jobs">
+        <li>See the job board for current openings.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="rct-section">
+    <div class="container">
+      <h2>Start here</h2>
+      <div class="rct-start">
+        {% for group in site.data.start_here %}
+        <div>
+          <h3>{{ group.heading }}</h3>
+          <ul>
+            {% for item in group.items %}
+            <li>
+              <a href="{{ site.baseurl }}/newsletter_issues/{{ item.issue }}">{{ item.title }}</a>
+              <p>{{ item.blurb | smartify }}</p>
+            </li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endfor %}
+      </div>
+      <p class="rct-guides"><strong>Longer guides:</strong>
+        <a href="{{ site.baseurl }}/one-on-ones">Starting one-on-ones</a>
+        <a href="{{ site.baseurl }}/feedback">Giving feedback</a>
+        <a href="{{ site.baseurl }}/testimonials">Collecting success stories</a>
+        <a href="{{ site.baseurl }}/should-I-manage">Do I want to be a manager?</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="rct-section rct-tint">
+    <div class="container rct-two">
+      <div>
+        <h2>From the archive</h2>
+        <form class="rct-search" action="{{ site.baseurl }}/archive" method="get" role="search">
+          <label class="sr-only" for="home-search">Search back issues</label>
+          <input id="home-search" name="q" type="search" placeholder="Try hiring, strategy or cost recovery" required>
+          <button type="submit">Search</button>
+        </form>
+        <a class="rct-more" href="{{ site.baseurl }}/archive">All {{ issues.size }} issues</a>
+      </div>
+      <div>
+        <ul class="rct-list">
+          {% for issue in issues offset: 1 limit: 5 %}
+          {% assign p = issue.title | split: " - " %}
+          <li>
+            <a href="{{ issue.url | remove: '.html' }}">{% if p.size > 2 %}{{ p | slice: 2, 9 | join: " - " }}{% else %}{% assign t = issue.subtitle | split: "Plus:" | first | strip %}{% assign last = t | slice: -1 %}{% if last == "." %}{{ t | split: "" | reverse | join: "" | remove_first: "." | split: "" | reverse | join: "" }}{% else %}{{ t }}{% endif %}{% endif %}</a>
+            <span class="rct-meta">{{ p[0] }}, {{ issue.date | date: "%-d %b %Y" }}</span>
+          </li>
+          {% endfor %}
+        </ul>
       </div>
     </div>
-  </div>
-</section>
-<!-- About Section End -->
+  </section>
 
-<!-- Feature Section Start -->
-{% include features.html props=page.features %}
-<!-- Feature Section End -->
+  <section class="rct-section">
+    <div class="container rct-two">
+      {% for q in page.quotes %}
+      <figure class="rct-quote">
+        <blockquote>“{{ q.text | smartify }}”</blockquote>
+        <figcaption>{{ q.name }}, <a href="{{ q.url }}">{{ q.source }}</a></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </section>
 
-<!-- Service Section Start -->
-{% include services.html props=page.services %}
-<!-- Service Section End -->
+</div>
 
-{% include faq.html props=page.faq %}
+<script>
+(function () {
+  var list = document.getElementById('home-jobs');
+  fetch('{{ site.baseurl }}/assets/data/jobs.json').then(function (r) { return r.json(); }).then(function (d) {
+    // Reader-submitted (featured) jobs first, then newest. Jobs are added in batches
+    // that share a date, so ties are shuffled to give each one a turn on the homepage.
+    var jobs = d.jobs.map(function (j) { return { j: j, r: Math.random() }; }).sort(function (a, b) {
+      return (b.j.featured ? 1 : 0) - (a.j.featured ? 1 : 0) ||
+        (b.j.posted || '').localeCompare(a.j.posted || '') || a.r - b.r;
+    }).map(function (x) { return x.j; });
+    if (!jobs.length) return;
+    list.textContent = '';
+    jobs.slice(0, 6).forEach(function (j) {
+      var li = document.createElement('li'), a = document.createElement('a'), m = document.createElement('span');
+      a.textContent = j.title;
+      a.href = /^https?:\/\//i.test(j.url) ? j.url : '{{ site.baseurl }}/jobs';
+      m.className = 'rct-meta';
+      m.textContent = [j.company, j.location].filter(Boolean).join(', ');
+      li.appendChild(a); li.appendChild(m); list.appendChild(li);
+    });
+    document.getElementById('home-jobs-more').textContent = 'See all ' + jobs.length + ' jobs';
+    // d.generated is when the board was last updated, e.g. 2026-12-26T14:51:03
+    var when = new Date((d.generated || '').slice(0, 10) + 'T00:00:00Z');
+    if (isNaN(when)) return;
+    var date = when.toLocaleDateString('en-CA', { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric' });
+    document.getElementById('home-jobs-status').textContent = jobs.length + ' openings, last updated ' + date + '.';
+    var hero = document.getElementById('hero-jobs');
+    if (hero) hero.textContent = ', with ' + jobs.length + ' openings as of ' + date;
+  }).catch(function () {});
+})();
+</script>

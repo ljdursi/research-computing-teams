@@ -23,7 +23,10 @@
     {% include scripts.html %}
     <script>
         window.onload = function() {
-            new PagefindUI({ element: "#pf2search", showSubResults: true, pageSize: 20, bundlePath: "/pagefind/" });
+            const search = new PagefindUI({ element: "#pf2search", showSubResults: true, pageSize: 20, bundlePath: "/pagefind/" });
+            // Searches from the homepage arrive as /archive?q=...
+            const q = new URLSearchParams(window.location.search).get("q");
+            if (q) search.triggerSearch(q);
         };
     </script>
   </body>

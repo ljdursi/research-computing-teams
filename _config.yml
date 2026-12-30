@@ -2,6 +2,11 @@ email: jonathan@researchcomputingteams.org
 description: Helping managers of technical research support teams reach their potential
 title:  Research Computing Teams
 
+# Email signups. Set to true to show a Subscribe button on the homepage and in
+# the footer; false shows a "signups are paused" note instead.
+signups_open: false
+signup_url: "https://buttondown.com/ljdursi"
+
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://www.researchcomputingteams.org"
 
@@ -45,3 +50,7 @@ exclude:
    - vendor/cache/
    - vendor/gems/
    - vendor/ruby/
+
+# Cloudflare Pages redirects for removed pages
+include:
+   - _redirects
