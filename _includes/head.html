@@ -36,10 +36,6 @@
   <meta property="article:tag" content="{{ tag }}" />
   {% endfor %} {% endif %} {% if page.author %}
   <meta property="article:author" content="{{ author }}" />
-  {% endif %} {% if page.name == 'index.md' %}
-  <title>{{site.title}}</title>
-  {% else %}
-  <title>{{page.title}}</title>
   {% endif %}
 
   <link

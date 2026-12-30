@@ -17,13 +17,21 @@
   {%- assign seo_description = page.description | default: page.subtitle | default: page.headline | default: site.description -%}
 {%- endif -%}
 {%- assign seo_description = seo_description | strip_html | normalize_whitespace -%}
+{%- comment -%} Issues: topic first, so it isn't cut off in search results. {%- endcomment -%}
+{%- if page.collection == "newsletter_issues" -%}
+  {%- include issue-parts.html issue=page -%}
+  {%- assign seo_title = issue_headline | append: " (RCT " | append: issue_number | append: ")" -%}
+{%- else -%}
+  {%- assign seo_title = page.title | default: site.title -%}
+{%- endif -%}
 {%- if page.url == "/404.html" %}
   <meta name="robots" content="noindex" />
 {%- else %}
   <link rel="canonical" href="{{ canonical_url }}" />
   <meta name="robots" content="index,follow" />
 {%- endif %}
+  <title>{{ seo_title | escape_once }}</title>
   <meta name="description" content="{{ seo_description | escape_once }}" />
   <meta property="og:url" content="{{ canonical_url }}" />
-  <meta property="og:title" content="{{ page.title | default: site.title | escape_once }}" />
+  <meta property="og:title" content="{{ seo_title | escape_once }}" />
   <meta property="og:description" content="{{ seo_description | escape_once }}" />
