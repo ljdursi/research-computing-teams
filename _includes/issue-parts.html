@@ -1,0 +1,36 @@
+{%- comment -%}
+  Splits an issue into display pieces. Pass include.issue; afterwards use:
+    issue_number    "#173"
+    issue_headline  the title without its number and date
+    issue_rest      the subtitle, minus its first item when that repeats the headline
+  Titles look like "#173 - 12 Nov 2023 - Headline"; a few early ones have no date.
+{%- endcomment -%}
+{%- assign ip = include.issue.title | split: " - " -%}
+{%- assign issue_number = ip[0] -%}
+{%- assign ip_year = include.issue.date | date: "%Y" -%}
+{%- assign ip_from = 1 -%}
+{%- if ip.size > 2 and ip[1] contains ip_year -%}{%- assign ip_from = 2 -%}{%- endif -%}
+{%- assign issue_headline = ip | slice: ip_from, 9 | join: " - " -%}
+{%- assign issue_rest = include.issue.subtitle | strip -%}
+
+{%- assign ip_lead = issue_rest | replace: "Plus:", "|" | replace: ";", "|" | replace: "? ", "?|" | split: "|" | first -%}
+{%- assign ip_drop = "'|’|“|”|?|,|(|)|:|.|!|&quot;" | split: "|" -%}
+{%- assign ip_h = issue_headline | downcase | replace: "-", " " | remove: '"' -%}
+{%- assign ip_l = ip_lead | downcase | replace: "-", " " | remove: '"' -%}
+{%- for c in ip_drop -%}{%- assign ip_h = ip_h | remove: c -%}{%- assign ip_l = ip_l | remove: c -%}{%- endfor -%}
+{%- assign ip_h = ip_h | prepend: " " | append: " " -%}
+{%- assign ip_words = ip_l | split: " " -%}
+{%- assign ip_hits = 0 -%}
+{%- for w in ip_words -%}
+  {%- assign ip_w = w | prepend: " " | append: " " -%}
+  {%- if ip_h contains ip_w -%}{%- assign ip_hits = ip_hits | plus: 1 -%}{%- endif -%}
+{%- endfor -%}
+{%- assign ip_score = 0 -%}
+{%- if ip_words.size > 0 -%}{%- assign ip_score = ip_hits | times: 100 | divided_by: ip_words.size -%}{%- endif -%}
+{%- if ip_score >= 40 -%}
+  {%- assign issue_rest = issue_rest | remove_first: ip_lead | strip -%}
+  {%- assign ip_c = issue_rest | slice: 0 -%}
+  {%- if ip_c == ";" -%}{%- assign issue_rest = issue_rest | remove_first: ";" | strip -%}{%- endif -%}
+  {%- assign ip_c = issue_rest | slice: 0, 5 -%}
+  {%- if issue_rest != "" and ip_c != "Plus:" -%}{%- assign issue_rest = issue_rest | prepend: "Plus: " -%}{%- endif -%}
+{%- endif -%}

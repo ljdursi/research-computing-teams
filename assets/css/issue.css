@@ -32,3 +32,7 @@
 }
 @media print{.issue-toc,.issue-bar{display:none!important}}
 .issue-toc[hidden],.issue-bar[hidden]{display:none!important}
+.issue-kicker{color:#cfe0fa;font-size:18px;font-weight:500;margin:0 0 10px}
+.issue-standfirst{color:#e3ecfb;font-size:18px;line-height:1.55;max-width:760px;margin:0}
+.issue-title-content #email-title{font-size:46px;max-width:960px;margin-bottom:18px}
+@media(max-width:768px){.issue-title-content #email-title{font-size:30px}.issue-kicker,.issue-standfirst{font-size:16px}}
