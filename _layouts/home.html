@@ -12,6 +12,7 @@ layout: default
       <div>
         <h1>{{ page.headline }}</h1>
         <p class="rct-lede">{{ page.lede | smartify }}</p>
+        {% if page.notice %}<p class="rct-notice"><strong>{{ page.notice }}</strong> In the meantime, the <a href="#jobs">job board</a> is still being maintained<span id="hero-jobs"></span>.</p>{% endif %}
         {% include signup.html %}
       </div>
       <a class="rct-latest" href="{{ latest.url | remove: '.html' }}">
@@ -20,6 +21,19 @@ layout: default
         <span class="rct-latest-sub">{{ latest.subtitle }}</span>
         <span class="rct-meta">{{ parts[0] }}, {{ latest.date | date: "%-d %B %Y" }}</span>
       </a>
+    </div>
+  </section>
+
+  <section class="rct-section" id="jobs">
+    <div class="container">
+      <div class="rct-jobs-head">
+        <h2>Jobs leading research computing teams</h2>
+        <a class="rct-button" id="home-jobs-more" href="{{ site.baseurl }}/jobs">See all jobs</a>
+      </div>
+      <p class="rct-jobs-status"><span id="home-jobs-status"></span> Know of one that's missing? <a href="mailto:{{ site.email }}?subject=Job%20for%20the%20RCT%20job%20board">Send me the link</a> and I'll add it for free.</p>
+      <ul class="rct-list rct-jobs" id="home-jobs">
+        <li>See the job board for current openings.</li>
+      </ul>
     </div>
   </section>
 
@@ -59,6 +73,9 @@ layout: default
           <input id="home-search" name="q" type="search" placeholder="Try hiring, strategy or cost recovery" required>
           <button type="submit">Search</button>
         </form>
+        <a class="rct-more" href="{{ site.baseurl }}/archive">All {{ issues.size }} issues</a>
+      </div>
+      <div>
         <ul class="rct-list">
           {% for issue in issues offset: 1 limit: 5 %}
           {% assign p = issue.title | split: " - " %}
@@ -68,14 +85,6 @@ layout: default
           </li>
           {% endfor %}
         </ul>
-        <a class="rct-more" href="{{ site.baseurl }}/archive">All {{ issues.size }} issues</a>
-      </div>
-      <div>
-        <h2>Jobs leading teams</h2>
-        <ul class="rct-list" id="home-jobs">
-          <li>See the job board for current openings.</li>
-        </ul>
-        <a class="rct-more" id="home-jobs-more" href="{{ site.baseurl }}/jobs">All jobs</a>
       </div>
     </div>
   </section>
@@ -100,7 +109,7 @@ layout: default
     var jobs = d.jobs.slice().sort(function (a, b) { return (b.posted || '').localeCompare(a.posted || ''); });
     if (!jobs.length) return;
     list.textContent = '';
-    jobs.slice(0, 5).forEach(function (j) {
+    jobs.slice(0, 6).forEach(function (j) {
       var li = document.createElement('li'), a = document.createElement('a'), m = document.createElement('span');
       a.textContent = j.title;
       a.href = /^https?:\/\//i.test(j.url) ? j.url : '{{ site.baseurl }}/jobs';
@@ -108,7 +117,14 @@ layout: default
       m.textContent = [j.company, j.location].filter(Boolean).join(', ');
       li.appendChild(a); li.appendChild(m); list.appendChild(li);
     });
-    document.getElementById('home-jobs-more').textContent = 'All ' + jobs.length + ' jobs';
+    document.getElementById('home-jobs-more').textContent = 'See all ' + jobs.length + ' jobs';
+    // d.generated is when the board was last updated, e.g. 2026-12-26T14:51:03
+    var when = new Date((d.generated || '').slice(0, 10) + 'T00:00:00Z');
+    if (isNaN(when)) return;
+    var date = when.toLocaleDateString('en-CA', { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric' });
+    document.getElementById('home-jobs-status').textContent = jobs.length + ' openings, last updated ' + date + '.';
+    var hero = document.getElementById('hero-jobs');
+    if (hero) hero.textContent = ', with ' + jobs.length + ' openings as of ' + date;
   }).catch(function () {});
 })();
 </script>

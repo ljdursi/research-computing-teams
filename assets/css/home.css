@@ -44,5 +44,14 @@
 .rct-quote{margin:0}
 .rct-quote blockquote{font-size:21px;line-height:1.5;color:#0b1533;margin:0 0 12px;padding:0;border:0}
 .rct-quote figcaption{font-size:15px;color:#56617c}
+.rct-notice{max-width:36em;margin-bottom:14px!important}
+.rct-jobs-head{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-bottom:12px}
+.rct-home .rct-jobs-head h2{margin:0}
+.rct-home a.rct-button{background:#1e63bd;color:#fff;font-weight:600;padding:12px 22px;border-radius:4px}
+.rct-home a.rct-button:hover{background:#0b1533;color:#fff}
+.rct-jobs-status{margin-bottom:14px!important}
+.rct-jobs-status a{text-decoration:underline}
+.rct-jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px}
+@media(max-width:767px){.rct-jobs{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:991px){.rct-hero-grid,.rct-two{grid-template-columns:minmax(0,1fr);gap:44px}.rct-start{grid-template-columns:minmax(0,1fr);gap:26px}.rct-hero,.rct-section{padding:52px 0}}
 @media(max-width:576px){.rct-home h1{font-size:37px!important}.rct-home h2{font-size:28px!important}.rct-hero .rct-lede{font-size:18px}.rct-guides a{display:block;margin:10px 0 0}.rct-home a.rct-latest{padding:24px}}
