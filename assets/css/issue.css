@@ -15,7 +15,7 @@
 @media(min-width:1100px){
   .issue-layout.has-toc{display:grid;grid-template-columns:250px minmax(0,700px);gap:80px;align-items:start}
   .issue-layout.has-toc #email-content{margin:0}
-  .issue-toc{position:sticky;top:140px;max-height:calc(100vh - 170px);overflow-y:auto}
+  .issue-toc{position:sticky;top:140px;max-height:calc(100vh - 170px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#c3ccdd transparent}
 }
 @media(max-width:1099px){
   .issue-layout{margin-top:44px}
