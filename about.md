@@ -19,3 +19,9 @@ But while there are many websites and podcasts, newsletters and tutorials, on th
 * Technically capable in research computing and data
 * Responsible, or intending to be responsible, for managing or designing research computing teams or efforts
 * Looking for information on and a community around managing research computing teams and efforts
+
+## Your email address
+
+**Will my email address get sold/used for anything else?** No. I’ll use it only for sending you my thoughts on R&D computing teams, and when you no longer care to continue hearing those thoughts, unsubscribe at any time, and I’ll remove the unsubscribed member’s information routinely. No one other than me and whatever tool I’m using at the time to send out the newsletter will ever have access to your email address.
+
+**How much tracking is being done in your emails?** None; there is no tracking or analytics for the emails, and only the most rudimentary logging on the website. That means the only way I find out what and if you’re reading, liked what you read, or were interested in some parts more than others is when you email me to tell me!

@@ -23,38 +23,12 @@
         <div class="col-xl-8 col-lg-6 col-md-6">
           <div class="widget footer-widget">
             <h2 class="text-white mrb-30" id="subscribe">{{site.title}}</h2>
-            <p class="text-light-gray">
+            {% if site.signups_open %}<p class="text-light-gray">
               Receive link roundups with commentary and occasional longer posts,
               and reply to any message directly to me with thoughts, comments,
               and feedback
-            </p>
-            <form
-              action="https://buttondown.email/api/emails/embed-subscribe/ljdursi"
-              method="post"
-              target="popupwindow"
-              onsubmit="window.open('https://www.researchcomputingteams.org/archive', 'popupwindow')"
-              class="embeddable-buttondown-form"
-            >
-              <div class="row align-items-center">
-                <div class="col-xl-8">
-                  <input
-                    id="bd-email"
-                    name="email"
-                    type="text"
-                    class="form-control"
-                    placeholder="Enter Your Email"
-                  />
-                </div>
-                <div class="col-xl-4">
-                  <button
-                    type="submit"
-                    class="cs-btn-one btn-gradient-color btn-sm has-icon mt-4 mt-xl-0 btn-md text-left text-xl-right"
-                  >
-                    <i class="webexflaticon flaticon-send"></i>Subscribe
-                  </button>
-                </div>
-              </div>
-            </form>
+            </p>{% endif %}
+            {% include signup.html %}
           </div>
         </div>
       </div>

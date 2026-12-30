@@ -1,0 +1,13 @@
+{% comment %}
+  Signup block for the homepage and footer. Controlled by signups_open in _config.yml.
+  When open it links to the Buttondown-hosted page rather than embedding a form,
+  since the embedded form is what was being abused.
+{% endcomment %}
+<div class="signup-block">
+{% if site.signups_open %}
+  <a class="signup-button" href="{{ site.signup_url }}">Subscribe by email</a>
+  <p class="signup-note">Free, and no tracking. Reply to any issue and it comes straight to me.</p>
+{% else %}
+  <p class="signup-note"><strong>Email signups are paused</strong> - the form was being used to sign up people who hadn't asked. For now, you can follow new issues by <a href="{{ site.baseurl }}/newsletter_issues.rss">RSS</a>.</p>
+{% endif %}
+</div>

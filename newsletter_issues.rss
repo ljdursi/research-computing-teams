@@ -7,14 +7,15 @@ layout: null
     <title>{{ site.title | xml_escape }}</title>
     <description>{{ site.description }}</description>
     <link>{{ site.url }}</link>
-    {% for post in site.newsletter_issues %}
+    {% assign recent = site.newsletter_issues | where_exp: "i", "i.draft != true" | reverse %}
+    {% for post in recent limit: 20 %}
       {% unless post.draft %}
         <item>
           <title>{{ post.title | xml_escape }}</title>
           <description>{{ post.subtitle | xml_escape }}
           
                        {{ post.content | xml_escape }}</description>
-          <pubDate>{{ post.date | date_to_xmlschema }}</pubDate>
+          <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
           <link>{{ post.url | remove: '.html' | absolute_url }}</link>
           <guid isPermaLink="true">{{ post.url | absolute_url }}</guid>
           {% if post.hero_img %}
