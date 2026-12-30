@@ -16,6 +16,6 @@ Enter text below to search back issues
 
 <ol class="archive-issue">
 {% for post in site.newsletter_issues reversed %}
-    <li><a href="{{ post.url | remove: '.html'}}">{{ post.title }}</a>{% if post.subtitle %} - {{ post.subtitle }}{% endif %}</li>
+    {% include issue-parts.html issue=post %}<li><a href="{{ post.url | remove: '.html'}}">{{ post.title }}</a>{% if issue_rest and issue_rest != "" %} - {{ issue_rest }}{% endif %}</li>
 {% endfor %}
 </ol>

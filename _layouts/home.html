@@ -3,7 +3,7 @@ layout: default
 ---
 {% assign issues = site.newsletter_issues | where_exp: "i", "i.draft != true" | reverse %}
 {% assign latest = issues | first %}
-{% assign parts = latest.title | split: " - " %}
+{% include issue-parts.html issue=latest %}
 
 <div class="rct-home">
 
@@ -17,9 +17,9 @@ layout: default
       </div>
       <a class="rct-latest" href="{{ latest.url | remove: '.html' }}">
         <span class="rct-label">Latest issue</span>
-        <span class="rct-latest-title">{% if parts.size > 2 %}{{ parts | slice: 2, 9 | join: " - " }}{% else %}{{ latest.title }}{% endif %}</span>
-        <span class="rct-latest-sub">{{ latest.subtitle }}</span>
-        <span class="rct-meta">{{ parts[0] }}, {{ latest.date | date: "%-d %B %Y" }}</span>
+        <span class="rct-latest-title">{{ issue_headline }}</span>
+        <span class="rct-latest-sub">{{ issue_rest }}</span>
+        <span class="rct-meta">{{ issue_number }}, {{ latest.date | date: "%-d %B %Y" }}</span>
       </a>
     </div>
   </section>

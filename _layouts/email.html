@@ -1,25 +1,23 @@
 ---
 layout: default
 ---
+{% include issue-parts.html issue=page %}
 
 <section class="page-title-section">
   <div class="container">
     <div class="row">
       <div class="col-xl-12">
         <div class="page-title-content issue-title-content">
-          <h1 class="title text-white" id="email-title">
-            {{page.title}}
-          </h1>
-          <h4 class="text-white">
-            {{page.subtitle}}
-          </h4>
+          <p class="issue-kicker">{{ issue_number }}, {{ page.date | date: "%-d %B %Y" }}</p>
+          <h1 class="title text-white" id="email-title" data-pagefind-meta="title:{{ page.title | escape }}">{{ issue_headline }}</h1>
+          {% if issue_rest != "" %}<p class="issue-standfirst">{{ issue_rest }}</p>{% endif %}
         </div>
           <nav aria-label="breadcrumb">
             <ol class="breadcrumb">
               <li class="breadcrumb-item"><a href="/">Home</a></li>
               <li class="breadcrumb-item"><a href="/archive">Archive</a></li>
               <li id="breadcrumb-email" class="breadcrumb-item active" aria-current="page">
-                {{ page.title | split: " - " | first }}
+                {{ issue_number }}
               </li>
             </ol>
           </nav>
