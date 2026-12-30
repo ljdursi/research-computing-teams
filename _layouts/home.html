@@ -106,7 +106,12 @@ layout: default
 (function () {
   var list = document.getElementById('home-jobs');
   fetch('{{ site.baseurl }}/assets/data/jobs.json').then(function (r) { return r.json(); }).then(function (d) {
-    var jobs = d.jobs.slice().sort(function (a, b) { return (b.posted || '').localeCompare(a.posted || ''); });
+    // Reader-submitted (featured) jobs first, then newest. Jobs are added in batches
+    // that share a date, so ties are shuffled to give each one a turn on the homepage.
+    var jobs = d.jobs.map(function (j) { return { j: j, r: Math.random() }; }).sort(function (a, b) {
+      return (b.j.featured ? 1 : 0) - (a.j.featured ? 1 : 0) ||
+        (b.j.posted || '').localeCompare(a.j.posted || '') || a.r - b.r;
+    }).map(function (x) { return x.j; });
     if (!jobs.length) return;
     list.textContent = '';
     jobs.slice(0, 6).forEach(function (j) {
