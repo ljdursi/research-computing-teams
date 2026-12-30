@@ -1,6 +1,4 @@
 ---
-- name: How RCT Can Help
-  url: /managers
 - name: Jobs
   url: "/jobs"
 - url: "/archive"

@@ -50,3 +50,7 @@ exclude:
    - vendor/cache/
    - vendor/gems/
    - vendor/ruby/
+
+# Cloudflare Pages redirects for removed pages
+include:
+   - _redirects
