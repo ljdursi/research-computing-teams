@@ -29,6 +29,9 @@
 {%- else %}
   <link rel="canonical" href="{{ canonical_url }}" />
   <meta name="robots" content="index,follow" />
+  {%- unless page.collection == "interviews" or page.url contains "testimonials" %}
+  <link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/" />
+  {%- endunless %}
 {%- endif %}
   <title>{{ seo_title | escape_once }}</title>
   <meta name="description" content="{{ seo_description | escape_once }}" />
@@ -36,7 +39,6 @@
   <meta property="og:title" content="{{ seo_title | escape_once }}" />
   <meta property="og:description" content="{{ seo_description | escape_once }}" />
 {%- if page.collection == "newsletter_issues" %}
-  <link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
