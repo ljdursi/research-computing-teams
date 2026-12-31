@@ -20,6 +20,8 @@ Everything I've written here, including the newsletter, the guides (web pages, P
 
 CC0 doesn't cover material that belongs to other people: the website theme by [WebexTheme](https://themeforest.net/user/webextheme), third-party images, fonts and scripts, passages quoted from other sources, and the words of interviewees and people who gave testimonials.
 
+The newsletter issues and guides, combined with Jonathan's Manager, Ph.D. newsletter and dursi.ca blog, are also published as a cleaned-up dataset on Hugging Face: [ljdursi/research-team-management-writing](https://huggingface.co/datasets/ljdursi/research-team-management-writing).
+
 ## Building the site
 
 This is a [Jekyll](https://jekyllrb.com) site:
