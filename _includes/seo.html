@@ -35,3 +35,21 @@
   <meta property="og:url" content="{{ canonical_url }}" />
   <meta property="og:title" content="{{ seo_title | escape_once }}" />
   <meta property="og:description" content="{{ seo_description | escape_once }}" />
+{%- if page.collection == "newsletter_issues" %}
+  <link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": {{ issue_headline | jsonify }},
+    "description": {{ seo_description | jsonify }},
+    "url": {{ canonical_url | jsonify }},
+    "datePublished": {{ page.date | date: "%Y-%m-%d" | jsonify }},
+    "dateModified": {{ page.updated | default: page.date | date: "%Y-%m-%d" | jsonify }},
+    "author": { "@type": "Person", "name": "Jonathan Dursi" },
+    "isPartOf": { "@type": "Periodical", "name": {{ site.title | jsonify }}, "url": {{ site.url | jsonify }} },
+    "isAccessibleForFree": true,
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+  </script>
+{%- endif %}
