@@ -8,7 +8,7 @@ The newsletter is about managing teams that support research with computing, sof
 
 | Path | Contents |
 |---|---|
-| `_newsletter_issues/` | Every issue, one Markdown file each. The header gives the title, date, description and topics. |
+| `_newsletter_issues/` | Every issue, one Markdown file each. The header gives the title, date, description and contents, and the `topic:` used to sort it on the archive page (topics are listed in `_data/topics.yml`). |
 | `_interviews/` | Interviews with research computing leaders |
 | `*.md` | The site's pages, including guides to hiring, becoming a manager and showing your team's impact |
 | `assets/pdfs/` | Guides and slides, including a how-to on starting one-on-ones |
