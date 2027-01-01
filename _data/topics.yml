@@ -1,0 +1,16 @@
+# Topics on the archive page, in the order they're shown.
+# Each issue has one, set by "topic:" in its front matter, chosen for its main piece.
+- key: strategy
+  name: Strategy, services and impact
+- key: manager
+  name: Being a manager
+- key: people
+  name: Managing people
+- key: hiring
+  name: Hiring, onboarding and departures
+- key: team
+  name: How the team works
+- key: research
+  name: Researchers and our community
+- key: tech
+  name: Software, data, systems and AI

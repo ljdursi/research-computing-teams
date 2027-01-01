@@ -7,13 +7,55 @@
 	<div class="preloader"></div>
 	<!-- Preloader End -->
     {% include navigation.html %}
-    {% include hero.html title=page.title bgColor=page.bgColor bgImg=page.bgImg %}
-    <main role="main" data-pagefind-ignore="all">
+    {% assign issues = site.newsletter_issues | where_exp: "i", "i.draft != true" | reverse %}
+    {% assign years = issues | group_by_exp: "i", "i.date | date: '%Y'" %}
+    <main role="main" class="rct-archive" data-pagefind-ignore="all">
+      <section class="rct-archive-head">
+        <div class="container">
+          <h1>{{ page.title }}</h1>
+          <p>{{ issues.size }} issues since January 2020, for people who lead research computing, software, data and AI teams. New here? The <a href="{{ site.baseurl }}/guides">guides</a> are a good place to start.</p>
+          <div id="pf2search"></div>
+        </div>
+      </section>
 
-      <div class="container my-100">
-        <div class="markdown-body">{{content}}</div>
+      <div class="container" id="archive-browse">
+        <div class="rct-topics" id="archive-topics" role="group" aria-label="Show issues by topic" hidden>
+          <button type="button" data-topic="" aria-pressed="true">All topics <span>{{ issues.size }}</span></button>
+          {% for t in site.data.topics %}
+          {% assign n = issues | where: "topic", t.key | size %}
+          <button type="button" data-topic="{{ t.key }}" aria-pressed="false">{{ t.name }} <span>{{ n }}</span></button>
+          {% endfor %}
+        </div>
+        <nav class="rct-years" aria-label="Jump to a year">
+          <span>Jump to</span>
+          {% for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor %}
+        </nav>
+        <p class="sr-only" id="archive-status" aria-live="polite"></p>
+
+        {% for y in years %}
+        <section class="rct-year" id="y{{ y.name }}">
+          <h2>{{ y.name }}</h2>
+          <ul>
+            {% for post in y.items %}
+            {% include issue-parts.html issue=post %}
+            {% assign blurb = post.description %}
+            {% if issue_rest != "" %}{% assign blurb = blurb | split: " Plus " | first %}{% endif %}
+            <li data-topic="{{ post.topic }}">
+              <p class="rct-meta">{{ issue_number }}<span>{{ post.date | date: "%-d %b %Y" }}</span></p>
+              <div>
+                <h3><a href="{{ post.url | remove: '.html' }}">{{ issue_headline | smartify }}</a></h3>
+                <p>{{ blurb | smartify }}</p>
+                {% if issue_rest != "" %}
+                <details><summary>Also in this issue</summary><p>{{ issue_rest | remove_first: "Plus:" | strip | smartify }}</p></details>
+                {% endif %}
+              </div>
+            </li>
+            {% endfor %}
+          </ul>
+        </section>
+        {% endfor %}
       </div>
-      
+
     </main>
     	<!-- BACK TO TOP SECTION -->
   	<div class="back-to-top bg-gradient-color">
@@ -25,9 +67,57 @@
         window.onload = function() {
             const search = new PagefindUI({ element: "#pf2search", showSubResults: true, pageSize: 20, bundlePath: "/pagefind/" });
             // Searches from the homepage arrive as /archive?q=...
-            const q = new URLSearchParams(window.location.search).get("q");
+            const params = new URLSearchParams(window.location.search);
+            const q = params.get("q");
             if (q) search.triggerSearch(q);
+
+            // Hide the list of issues while search results are showing.
+            const box = document.getElementById("pf2search");
+            const browse = document.getElementById("archive-browse");
+            const sync = () => setTimeout(() => {
+                const input = box.querySelector("input");
+                browse.hidden = !!(input && input.value.trim());
+            }, 0);
+            box.addEventListener("input", sync);
+            box.addEventListener("click", sync);
+            sync();
         };
+
+        // Topic filters. /archive?topic=hiring opens with that topic chosen.
+        (function() {
+            const bar = document.getElementById("archive-topics");
+            const buttons = Array.from(bar.querySelectorAll("button"));
+            const years = Array.from(document.querySelectorAll(".rct-year"));
+            const status = document.getElementById("archive-status");
+            function show(topic) {
+                if (!buttons.some(b => b.dataset.topic === topic)) topic = "";
+                let n = 0;
+                years.forEach(y => {
+                    let any = false;
+                    y.querySelectorAll("li").forEach(li => {
+                        li.hidden = !!topic && li.dataset.topic !== topic;
+                        if (!li.hidden) { any = true; n++; }
+                    });
+                    y.hidden = !any;
+                    document.querySelector('.rct-years a[href="#' + y.id + '"]').hidden = !any;
+                });
+                buttons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.topic === topic)));
+                status.textContent = "Showing " + n + " issues";
+            }
+            bar.addEventListener("click", e => {
+                const b = e.target.closest("button");
+                if (!b) return;
+                show(b.dataset.topic);
+                const url = new URL(window.location);
+                url.hash = "";
+                if (b.dataset.topic) url.searchParams.set("topic", b.dataset.topic);
+                else url.searchParams.delete("topic");
+                history.replaceState(null, "", url);
+            });
+            bar.hidden = false;
+            const t = new URLSearchParams(window.location.search).get("topic");
+            if (t) show(t);
+        })();
     </script>
   </body>
 </html>

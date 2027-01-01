@@ -1,0 +1,43 @@
+.rct-archive{color:#1b2540;font-size:17px;line-height:1.6}
+.rct-archive h1,.rct-archive h2,.rct-archive h3{color:#0b1533;letter-spacing:0}
+.rct-archive h1{font-size:46px!important;line-height:1.15!important;font-weight:700;margin:0 0 14px}
+.rct-archive p{margin:0}
+.rct-archive a{color:#174f9c}
+.rct-archive a:hover{color:#0b1533;text-decoration:underline}
+.rct-archive a:focus-visible,.rct-archive button:focus-visible,.rct-archive summary:focus-visible{outline:3px solid #f0a020;outline-offset:2px}
+.rct-archive [hidden]{display:none!important}
+.rct-archive-head{background:#eaf1fb;padding:56px 0 48px}
+.rct-archive-head p{font-size:18px;max-width:42em}
+.rct-archive-head p a{text-decoration:underline}
+#pf2search{--pagefind-ui-primary:#174f9c;--pagefind-ui-text:#1b2540;--pagefind-ui-border:#8a94ab;--pagefind-ui-border-width:1px;--pagefind-ui-border-radius:4px;--pagefind-ui-font:inherit;margin-top:26px}
+.rct-topics{display:flex;flex-wrap:wrap;gap:10px;padding-top:40px}
+.rct-topics button{background:#fff;color:#174f9c;border:1px solid #8a94ab;border-radius:4px;padding:8px 14px;font-size:16px;font-weight:600;line-height:1.4;text-align:left}
+.rct-topics button span{font-weight:400;color:#56617c;margin-left:4px}
+.rct-topics button:hover{border-color:#174f9c;background:#eaf1fb}
+.rct-topics button[aria-pressed="true"]{background:#174f9c;border-color:#174f9c;color:#fff}
+.rct-topics button[aria-pressed="true"] span{color:#cfe0fa}
+.rct-years{display:flex;flex-wrap:wrap;gap:6px 18px;padding-top:22px}
+.rct-years span{color:#56617c}
+.rct-years a{text-decoration:underline}
+.rct-year{padding-top:48px;scroll-margin-top:90px}
+.rct-year:last-child{padding-bottom:80px}
+.rct-archive h2{font-size:30px!important;line-height:1.25!important;font-weight:700;margin:0;padding-bottom:12px;border-bottom:2px solid #1e63bd}
+.rct-year ul{list-style:none;margin:0;padding:0}
+.rct-year li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1px solid #d8deea}
+.rct-year li>div{max-width:46em}
+.rct-archive .rct-meta{font-size:15px;line-height:1.6;padding-top:2px;color:#56617c}
+.rct-meta span{display:block}
+.rct-archive h3{font-size:20px!important;line-height:1.35!important;font-weight:600;margin:0 0 4px}
+.rct-year details{margin-top:6px;font-size:16px;color:#56617c}
+.rct-year summary{cursor:pointer;color:#174f9c;width:max-content}
+.rct-year details p{padding-top:4px}
+@media(max-width:767px){
+.rct-archive h1{font-size:34px!important}
+.rct-archive-head{padding:36px 0 32px}
+.rct-topics{padding-top:28px;gap:8px}
+.rct-topics button{font-size:15px;padding:8px 12px}
+.rct-year{padding-top:36px}
+.rct-year li{grid-template-columns:minmax(0,1fr);gap:4px;padding:18px 0}
+.rct-meta span{display:inline;margin-left:10px}
+.rct-archive h3{font-size:18px!important}
+}
