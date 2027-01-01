@@ -1,6 +1,8 @@
 ---
 - name: Jobs
   url: "/jobs"
+- name: Guides
+  url: "/guides"
 - url: "/archive"
   name: Newsletter Archive
 - url: "/about"
