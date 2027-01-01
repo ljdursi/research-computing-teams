@@ -10,6 +10,7 @@
 .rct-archive-head p{font-size:18px;max-width:42em}
 .rct-archive-head p a{text-decoration:underline}
 #pf2search{--pagefind-ui-primary:#174f9c;--pagefind-ui-text:#1b2540;--pagefind-ui-border:#8a94ab;--pagefind-ui-border-width:1px;--pagefind-ui-border-radius:4px;--pagefind-ui-font:inherit;margin-top:26px}
+#pf2search .pagefind-ui__search-input::placeholder{color:#56617c;opacity:1;font-weight:400}
 .rct-topics{display:flex;flex-wrap:wrap;gap:10px;padding-top:40px}
 .rct-topics button{background:#fff;color:#174f9c;border:1px solid #8a94ab;border-radius:4px;padding:8px 14px;font-size:16px;font-weight:600;line-height:1.4;text-align:left}
 .rct-topics button span{font-weight:400;color:#56617c;margin-left:4px}
@@ -37,7 +38,11 @@
 .rct-topics{padding-top:28px;gap:8px}
 .rct-topics button{font-size:15px;padding:8px 12px}
 .rct-year{padding-top:36px}
-.rct-year li{grid-template-columns:minmax(0,1fr);gap:4px;padding:18px 0}
+.rct-year li{grid-template-columns:minmax(0,1fr);gap:2px;padding:14px 0}
+.rct-year li>div>p{font-size:16px;line-height:1.5}
+.rct-year details{margin-top:2px}
 .rct-meta span{display:inline;margin-left:10px}
 .rct-archive h3{font-size:18px!important}
 }
+#archive-status{color:#56617c}
+#archive-status:not(:empty){padding-top:14px}

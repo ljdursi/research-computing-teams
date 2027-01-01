@@ -30,7 +30,7 @@
           <span>Jump to</span>
           {% for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor %}
         </nav>
-        <p class="sr-only" id="archive-status" aria-live="polite"></p>
+        <p id="archive-status" aria-live="polite"></p>
 
         {% for y in years %}
         <section class="rct-year" id="y{{ y.name }}">
@@ -65,7 +65,7 @@
     {% include scripts.html %}
     <script>
         window.onload = function() {
-            const search = new PagefindUI({ element: "#pf2search", showSubResults: true, pageSize: 20, bundlePath: "/pagefind/" });
+            const search = new PagefindUI({ element: "#pf2search", showSubResults: true, showImages: false, pageSize: 20, translations: { placeholder: "Search all issues" }, bundlePath: "/pagefind/" });
             // Searches from the homepage arrive as /archive?q=...
             const params = new URLSearchParams(window.location.search);
             const q = params.get("q");
